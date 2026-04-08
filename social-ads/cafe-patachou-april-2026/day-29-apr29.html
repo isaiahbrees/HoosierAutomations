@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 29 – The Art of the Omelette</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-cream); flex-direction: column; }
+
+  /* Warm wash */
+  .warm-wash {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 700px 500px at 60% 40%, rgba(201,151,58,0.07) 0%, transparent 60%),
+      radial-gradient(ellipse 500px 400px at 20% 70%, rgba(92,51,23,0.05) 0%, transparent 60%);
+  }
+
+  /* Full black header */
+  .header {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-dark);
+    padding: 0;
+  }
+
+  .header-inner {
+    padding: 26px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--cp-gold);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .tag-row {
+    display: flex;
+    gap: 12px;
+  }
+
+  .tag {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 2px;
+  }
+
+  .tag-gold { background: var(--cp-gold); color: var(--cp-dark); }
+  .tag-outline { background: transparent; border: 1px solid rgba(248,241,228,0.3); color: rgba(248,241,228,0.65); }
+
+  /* Hero section */
+  .hero {
+    position: relative;
+    z-index: 5;
+    padding: 50px 70px 30px;
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+  }
+
+  .hero-text {}
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 88px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.88;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-gold); }
+
+  .hero-icon { font-size: 100px; align-self: center; }
+
+  /* Horizontal rule */
+  .full-rule {
+    position: relative;
+    z-index: 5;
+    margin: 0 70px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--cp-gold), var(--cp-terracotta), rgba(92,51,23,0.1));
+  }
+
+  /* Bottom content */
+  .bottom {
+    flex: 1;
+    display: flex;
+    gap: 0;
+    position: relative;
+    z-index: 5;
+    padding: 30px 70px;
+  }
+
+  .bottom-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 50px;
+    border-right: 1px solid rgba(92,51,23,0.1);
+  }
+
+  .sub-headline {
+    font-family: var(--font-script);
+    font-size: 44px;
+    color: var(--cp-terracotta);
+    margin-bottom: 20px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    opacity: 0.82;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-terracotta); opacity: 1; }
+
+  .bottom-right {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    gap: 20px;
+  }
+
+  .omelette-types {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .omelette-type {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid rgba(92,51,23,0.1);
+    padding-bottom: 12px;
+  }
+
+  .omelette-type:last-child { border-bottom: none; padding-bottom: 0; }
+  .omelette-type .ot-dot { width: 8px; height: 8px; background: var(--cp-gold); border-radius: 50%; flex-shrink: 0; }
+
+  .omelette-type .ot-text {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--cp-espresso);
+    line-height: 1.4;
+  }
+
+  .omelette-type .ot-text strong { font-weight: 700; color: var(--cp-espresso); }
+
+  .made-to-order {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    padding: 14px 20px;
+    text-align: center;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .made-to-order span { color: var(--cp-gold); }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="warm-wash"></div>
+
+  <div class="header">
+    <div class="header-inner">
+      <span class="logo">Cafe Patachou</span>
+      <div class="tag-row">
+        <div class="tag tag-gold">Wednesday · Apr 29</div>
+        <div class="tag tag-outline">Fishers, IN</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Our Signature Dish</p>
+      <h1 class="headline">
+        The Art<br>
+        of the<br>
+        <em>Omelette.</em>
+      </h1>
+    </div>
+    <div class="hero-icon">🍳</div>
+  </div>
+
+  <div class="full-rule"></div>
+
+  <div class="bottom">
+    <div class="bottom-left">
+      <p class="sub-headline">Perfected since 1989.</p>
+      <p class="body-text">
+        Our omelettes are the heart of Cafe Patachou.
+        <strong>Made to order, every single time</strong> — fluffy, golden,
+        and filled with premium ingredients from local farms.
+        This is what breakfast was meant to be.
+      </p>
+    </div>
+
+    <div class="bottom-right">
+      <div class="omelette-types">
+        <div class="omelette-type">
+          <div class="ot-dot"></div>
+          <p class="ot-text"><strong>Classic</strong> — local eggs, herbs, cheese</p>
+        </div>
+        <div class="omelette-type">
+          <div class="ot-dot"></div>
+          <p class="ot-text"><strong>Veggie</strong> — seasonal, farm-fresh fillings</p>
+        </div>
+        <div class="omelette-type">
+          <div class="ot-dot"></div>
+          <p class="ot-text"><strong>Hearty</strong> — meats, peppers, onions</p>
+        </div>
+        <div class="omelette-type">
+          <div class="ot-dot"></div>
+          <p class="ot-text"><strong>Custom</strong> — your way, always</p>
+        </div>
+      </div>
+      <div class="made-to-order">Made <span>to order</span> · Every time</div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Mon–Fri 7am–3pm · cafepatachou.com · #CafePatachou · #Omelette
+    </span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 19 – National Garlic Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-linen); }
+
+  /* Organic leaf pattern */
+  .organic-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 10% 20%, rgba(74,124,89,0.08) 100px, transparent 100px),
+      radial-gradient(circle at 90% 80%, rgba(74,124,89,0.07) 120px, transparent 120px),
+      radial-gradient(circle at 50% 50%, rgba(74,124,89,0.04) 300px, transparent 300px);
+  }
+
+  /* Sage side banner */
+  .side-banner {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 120px;
+    background: var(--cp-sage);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    z-index: 5;
+  }
+
+  .side-banner .side-text {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: rgba(248,241,228,0.7);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  .side-banner .side-icon { font-size: 28px; }
+
+  /* Right content */
+  .right-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding-left: 140px;
+  }
+
+  /* Header */
+  .header {
+    padding: 26px 60px 26px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(92,51,23,0.1);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    letter-spacing: 0.04em;
+  }
+
+  .date-badge {
+    background: var(--cp-sage);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px 60px 30px 0;
+  }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-sage);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .garlic-icon { font-size: 72px; margin-bottom: 10px; }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 80px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.9;
+    margin-bottom: 16px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-sage); }
+
+  .script-line {
+    font-family: var(--font-script);
+    font-size: 44px;
+    color: var(--cp-terracotta);
+    margin-bottom: 30px;
+  }
+
+  .divider { width: 60px; height: 2px; background: var(--cp-gold); margin-bottom: 28px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    max-width: 680px;
+    margin-bottom: 32px;
+    opacity: 0.82;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-sage); opacity: 1; }
+
+  /* Ingredients list */
+  .ingredients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .ingredient {
+    background: var(--cp-sage);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 20px;
+  }
+
+  .ingredient.outline {
+    background: transparent;
+    border: 1.5px solid var(--cp-sage);
+    color: var(--cp-sage);
+  }
+
+  /* Footer */
+  .footer-strip {
+    padding: 16px 60px 16px 0;
+    border-top: 1px solid rgba(92,51,23,0.1);
+  }
+
+  .footer-info {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--cp-espresso);
+    opacity: 0.6;
+    line-height: 1.6;
+  }
+
+  .footer-info strong { font-weight: 700; opacity: 1; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="organic-bg"></div>
+
+  <!-- Side banner -->
+  <div class="side-banner">
+    <span class="side-icon">🌿</span>
+    <span class="side-text">April 19 · 2026</span>
+    <span class="side-icon">🧄</span>
+    <span class="side-text">National Garlic Day</span>
+    <span class="side-icon">🌿</span>
+  </div>
+
+  <div class="right-content">
+    <div class="header">
+      <span class="logo">Cafe Patachou</span>
+      <span class="date-badge">Sunday Brunch · Apr 19</span>
+    </div>
+
+    <div class="main">
+      <p class="holiday-tag">National Garlic Day</p>
+      <div class="garlic-icon">🧄</div>
+
+      <h1 class="headline">
+        We Season<br>
+        with <em>Love</em><br>
+        (and Garlic).
+      </h1>
+
+      <p class="script-line">The secret ingredient? Care.</p>
+
+      <div class="divider"></div>
+
+      <p class="body-text">
+        Our scratch kitchen uses <strong>real ingredients</strong> — locally sourced,
+        fresh, and full of flavor. Aromatics, herbs, seasonal produce — all woven
+        into every dish we serve. This is food made with intention.
+      </p>
+
+      <div class="ingredients">
+        <div class="ingredient">Local Produce</div>
+        <div class="ingredient outline">Fresh Herbs</div>
+        <div class="ingredient outline">Organic When Possible</div>
+        <div class="ingredient">Scratch Kitchen</div>
+      </div>
+    </div>
+
+    <div class="footer-strip">
+      <p class="footer-info">
+        <strong>Cafe Patachou · Fishers</strong> &nbsp;|&nbsp;
+        8654 E 116th St &nbsp;|&nbsp; Sun 8am–3pm &nbsp;|&nbsp; cafepatachou.com
+      </p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

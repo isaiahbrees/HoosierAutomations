@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 14 – National Pecan Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-sage); }
+
+  /* Organic pattern */
+  .organic-bg {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 15% 85%, rgba(248,241,228,0.06) 60px, transparent 60px),
+      radial-gradient(circle at 85% 15%, rgba(248,241,228,0.05) 80px, transparent 80px),
+      radial-gradient(circle at 50% 50%, rgba(201,151,58,0.04) 200px, transparent 200px);
+  }
+
+  /* Side border accent */
+  .left-accent {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 10px;
+    background: linear-gradient(to bottom, var(--cp-gold), var(--cp-terracotta), var(--cp-gold));
+  }
+
+  /* Right accent */
+  .right-accent {
+    position: absolute;
+    right: 0; top: 0; bottom: 0;
+    width: 10px;
+    background: linear-gradient(to bottom, var(--cp-gold), var(--cp-terracotta), var(--cp-gold));
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 28px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(248,241,228,0.15);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.04em;
+  }
+
+  .date-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(248,241,228,0.7);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 20px 90px;
+  }
+
+  .nut-icon { font-size: 72px; margin-bottom: 12px; }
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    opacity: 0.85;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 84px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.92;
+    margin-bottom: 20px;
+  }
+
+  .headline .script {
+    font-family: var(--font-script);
+    font-size: 72px;
+    color: var(--cp-gold);
+    font-weight: 500;
+    display: block;
+  }
+
+  .gold-bar {
+    width: 90px; height: 3px;
+    background: var(--cp-gold);
+    margin: 0 auto 30px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.88);
+    line-height: 1.75;
+    max-width: 700px;
+    margin-bottom: 36px;
+  }
+
+  .body-text strong { color: var(--cp-cream); font-weight: 700; }
+
+  /* Local sourcing badge */
+  .local-badge {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(0,0,0,0.2);
+    border: 1px solid rgba(248,241,228,0.15);
+    padding: 18px 40px;
+    border-radius: 2px;
+  }
+
+  .local-badge .badge-icon { font-size: 32px; }
+
+  .local-badge .badge-text {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.06em;
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .local-badge .badge-text span {
+    display: block;
+    font-weight: 300;
+    font-size: 13px;
+    opacity: 0.7;
+    font-style: italic;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.25);
+    border-top: 1px solid rgba(248,241,228,0.15);
+    padding: 18px 80px;
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.55); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="organic-bg"></div>
+  <div class="left-accent"></div>
+  <div class="right-accent"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-tag">Tuesday · April 14</span>
+  </div>
+
+  <div class="main">
+    <div class="nut-icon">🌰</div>
+    <p class="holiday-label">National Pecan Day</p>
+
+    <h1 class="headline">
+      Nutty About<br>
+      <span class="script">Local Ingredients.</span>
+    </h1>
+
+    <div class="gold-bar"></div>
+
+    <p class="body-text">
+      We source the finest <strong>local and often organic</strong> ingredients
+      because great food starts long before it hits the plate. Today we celebrate
+      nature's finest nut — and every ingredient that makes our menu extraordinary.
+    </p>
+
+    <div class="local-badge">
+      <span class="badge-icon">🌿</span>
+      <div class="badge-text">
+        Locally Sourced · Organic When Possible
+        <span>Supporting Indiana farms and producers</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN · cafepatachou.com · #LocalFirst · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 3 – Good Friday</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-sage); flex-direction: column; }
+
+  /* Vertical stripe pattern */
+  .stripe-bg {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 60px,
+      rgba(255,255,255,0.04) 60px,
+      rgba(255,255,255,0.04) 61px
+    );
+  }
+
+  /* Top ornament bar */
+  .ornament-bar {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.2);
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.04em;
+  }
+
+  .date-pill {
+    background: var(--cp-cream);
+    color: var(--cp-sage);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 22px;
+    border-radius: 30px;
+  }
+
+  /* Floral accent - CSS flowers */
+  .floral-top {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 60px;
+    opacity: 0.18;
+    letter-spacing: 20px;
+    z-index: 2;
+  }
+
+  /* Split layout */
+  .content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    padding: 20px 80px;
+    text-align: center;
+  }
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: rgba(248,241,228,0.7);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .cross-ornament {
+    font-size: 40px;
+    margin-bottom: 24px;
+    opacity: 0.7;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 88px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.9;
+    margin-bottom: 8px;
+  }
+
+  .headline-2 {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 52px;
+    font-weight: 400;
+    color: var(--cp-gold);
+    line-height: 1.2;
+    margin-bottom: 36px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.9);
+    line-height: 1.8;
+    max-width: 680px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: var(--cp-cream); font-weight: 700; }
+
+  /* Specials strip */
+  .specials-strip {
+    background: rgba(0,0,0,0.2);
+    border: 1px solid rgba(248,241,228,0.2);
+    padding: 20px 48px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    border-radius: 2px;
+  }
+
+  .special-item {
+    text-align: center;
+  }
+
+  .special-item .emoji { font-size: 28px; margin-bottom: 6px; }
+
+  .special-item p {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .special-divider { width: 1px; height: 50px; background: rgba(248,241,228,0.2); }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.25);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.65); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="stripe-bg"></div>
+
+  <div class="ornament-bar">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-pill">Good Friday · April 3</span>
+  </div>
+
+  <div class="content-area">
+    <p class="holiday-label">Good Friday · Holy Weekend</p>
+    <div class="cross-ornament">✦</div>
+
+    <h1 class="headline">Good Friday.</h1>
+    <h2 class="headline-2">Great Food.</h2>
+
+    <p class="body-text">
+      Start your Holy Weekend the right way — with a breakfast made entirely
+      <strong>from scratch</strong>, sourced locally, prepared with care.
+      Because every morning deserves something beautiful.
+    </p>
+
+    <div class="specials-strip">
+      <div class="special-item">
+        <div class="emoji">🥚</div>
+        <p>Omelettes</p>
+      </div>
+      <div class="special-divider"></div>
+      <div class="special-item">
+        <div class="emoji">🥐</div>
+        <p>Fresh Pastries</p>
+      </div>
+      <div class="special-divider"></div>
+      <div class="special-item">
+        <div class="emoji">🍵</div>
+        <p>Soups & Salads</p>
+      </div>
+      <div class="special-divider"></div>
+      <div class="special-item">
+        <div class="emoji">☕</div>
+        <p>Coffee & More</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN 46038<br>
+      Open Good Friday 7am–3pm · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

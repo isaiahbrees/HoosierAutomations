@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 15 – Tax Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-dark); }
+
+  /* Dark textured bg */
+  .dark-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(145deg, #0D0906 0%, var(--cp-dark) 40%, #1E1108 100%);
+  }
+
+  /* Receipt-like stripes */
+  .receipt-stripes {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 30px,
+      rgba(255,255,255,0.015) 30px,
+      rgba(255,255,255,0.015) 31px
+    );
+  }
+
+  /* Dollar sign accent */
+  .dollar-accent {
+    position: absolute;
+    font-size: 400px;
+    font-family: var(--font-serif);
+    font-weight: 900;
+    color: rgba(201,151,58,0.04);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1;
+    user-select: none;
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.04em;
+  }
+
+  .holiday-chip {
+    background: var(--cp-terracotta);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 2px;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 20px 70px;
+  }
+
+  .tax-icon { font-size: 60px; margin-bottom: 8px; }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    opacity: 0.8;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 90px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    margin-bottom: 16px;
+  }
+
+  .headline .gold { color: var(--cp-gold); }
+  .headline .italic { font-style: italic; }
+
+  .sub-headline {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 38px;
+    color: var(--cp-terracotta);
+    margin-bottom: 36px;
+    line-height: 1.2;
+  }
+
+  .gold-line {
+    width: 100px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+    margin: 0 auto 36px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.8);
+    line-height: 1.7;
+    max-width: 700px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  /* Reward box */
+  .reward-box {
+    display: flex;
+    gap: 0;
+    border: 1.5px solid rgba(201,151,58,0.4);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .reward-item {
+    flex: 1;
+    padding: 20px 24px;
+    text-align: center;
+    background: rgba(201,151,58,0.08);
+    border-right: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .reward-item:last-child { border-right: none; }
+  .reward-item .r-icon { font-size: 28px; margin-bottom: 8px; }
+  .reward-item .r-text {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .reward-item .r-sub {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.6);
+    margin-top: 4px;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.4);
+    border-top: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="dark-bg"></div>
+  <div class="receipt-stripes"></div>
+  <div class="dollar-accent">$</div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="holiday-chip">Tax Day · April 15</span>
+  </div>
+
+  <div class="main">
+    <div class="tax-icon">📋</div>
+    <p class="eyebrow">Happy Tax Day · April 15, 2026</p>
+
+    <h1 class="headline">
+      You<br>
+      <span class="italic gold">Deserve</span><br>
+      a Break.
+    </h1>
+
+    <p class="sub-headline">Come eat your feelings.</p>
+
+    <div class="gold-line"></div>
+
+    <p class="body-text">
+      Filing taxes is exhausting. But brunch? That's the easy part.
+      Treat yourself to <strong>scratch-made omelettes, fresh pastries</strong>,
+      and a cup of coffee — because after today, you've earned it.
+    </p>
+
+    <div class="reward-box">
+      <div class="reward-item">
+        <div class="r-icon">🥚</div>
+        <p class="r-text">Omelettes</p>
+        <p class="r-sub">Made to order</p>
+      </div>
+      <div class="reward-item">
+        <div class="r-icon">🥐</div>
+        <p class="r-text">Pastries</p>
+        <p class="r-sub">Baked fresh daily</p>
+      </div>
+      <div class="reward-item">
+        <div class="r-icon">☕</div>
+        <p class="r-text">Coffee</p>
+        <p class="r-sub">You need it</p>
+      </div>
+      <div class="reward-item">
+        <div class="r-icon">🥗</div>
+        <p class="r-text">Salads</p>
+        <p class="r-sub">Fresh & seasonal</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Open 7am–3pm · cafepatachou.com · #TaxDay · #TreatYourself
+    </span>
+  </div>
+</div>
+</body>
+</html>

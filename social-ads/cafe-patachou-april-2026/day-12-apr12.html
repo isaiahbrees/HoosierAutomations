@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 12 – National Grilled Cheese Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad {
+    background: var(--cp-gold);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Warm texture */
+  .warm-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, #D4A030 0%, var(--cp-gold) 50%, #B88A2A 100%);
+  }
+
+  /* Header bar */
+  .header {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-dark);
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+  }
+
+  .date-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Big text left */
+  .text-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 50px 50px 70px;
+  }
+
+  .comfort-badge {
+    display: inline-block;
+    background: var(--cp-dark);
+    color: var(--cp-gold);
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 80px;
+    font-weight: 900;
+    color: var(--cp-dark);
+    line-height: 0.9;
+    margin-bottom: 22px;
+  }
+
+  .headline em {
+    font-style: italic;
+    color: var(--cp-espresso);
+  }
+
+  .tagline {
+    font-family: var(--font-script);
+    font-size: 42px;
+    color: var(--cp-espresso);
+    margin-bottom: 32px;
+    line-height: 1.3;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--cp-dark);
+    line-height: 1.75;
+    margin-bottom: 32px;
+    opacity: 0.8;
+    max-width: 480px;
+  }
+
+  .body-text strong { font-weight: 700; opacity: 1; color: var(--cp-espresso); }
+
+  .hours-block {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    padding: 16px 28px;
+    display: inline-block;
+    border-radius: 2px;
+  }
+
+  .hours-block p {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.6;
+  }
+
+  .hours-block .sub-line {
+    font-weight: 300;
+    opacity: 0.7;
+    font-size: 12px;
+    margin-top: 2px;
+    text-transform: none;
+    letter-spacing: 0.04em;
+  }
+
+  /* Icon col */
+  .icon-col {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    border-left: 2px solid rgba(0,0,0,0.1);
+  }
+
+  .sandwich-icon { font-size: 130px; }
+
+  .comfort-words {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .comfort-word {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 900;
+    color: var(--cp-dark);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.65;
+  }
+
+  .comfort-word.highlighted {
+    background: var(--cp-dark);
+    color: var(--cp-gold);
+    padding: 6px 20px;
+    opacity: 1;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-dark);
+    border-top: none;
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="warm-bg"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-tag">National Grilled Cheese Day · Apr 12</span>
+  </div>
+
+  <div class="main">
+    <div class="text-col">
+      <div class="comfort-badge">National Grilled Cheese Sandwich Day</div>
+
+      <h1 class="headline">
+        The<br>
+        Ultimate<br>
+        <em>Comfort</em><br>
+        Food.
+      </h1>
+
+      <p class="tagline">Elevated.</p>
+
+      <p class="body-text">
+        We take the classics and make them extraordinary —
+        <strong>scratch-made bread, premium cheese</strong>, and the
+        attention to detail that turns a simple sandwich into
+        a moment worth savoring.
+      </p>
+
+      <div class="hours-block">
+        <p>Open Today · Mon–Fri 7am–3pm</p>
+        <p class="sub-line">8654 E 116th St · Fishers, Indiana</p>
+      </div>
+    </div>
+
+    <div class="icon-col">
+      <div class="sandwich-icon">🥪</div>
+      <div class="comfort-words">
+        <div class="comfort-word">Warm</div>
+        <div class="comfort-word highlighted">Scratch-Made</div>
+        <div class="comfort-word">Golden</div>
+        <div class="comfort-word">Perfection</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      cafepatachou.com · (317) 863-7530 · #GrilledCheeseDay · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>

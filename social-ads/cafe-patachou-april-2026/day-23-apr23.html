@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 23 – National Cherry Cheesecake Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-linen); flex-direction: column; }
+
+  /* Warm gradient wash */
+  .gradient-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 600px 500px at 80% 20%, rgba(181,84,28,0.07) 0%, transparent 60%),
+      radial-gradient(ellipse 500px 400px at 20% 80%, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  /* Header bar */
+  .header {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-espresso);
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .date-gold {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Large centered layout */
+  .main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Left content */
+  .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 60px 50px 70px;
+    border-right: 1px solid rgba(92,51,23,0.12);
+  }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 72px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.9;
+    margin-bottom: 18px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-terracotta); }
+
+  .divider { width: 60px; height: 2px; background: var(--cp-gold); margin-bottom: 24px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    margin-bottom: 30px;
+    opacity: 0.82;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-terracotta); opacity: 1; }
+
+  .script-closing {
+    font-family: var(--font-script);
+    font-size: 38px;
+    color: var(--cp-gold);
+  }
+
+  /* Right column */
+  .right {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 50px 40px;
+  }
+
+  .dessert-icon { font-size: 110px; }
+
+  .sweet-card {
+    background: var(--cp-espresso);
+    padding: 24px 28px;
+    text-align: center;
+    border-radius: 2px;
+    width: 100%;
+  }
+
+  .sweet-card .sc-title {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    margin-bottom: 8px;
+  }
+
+  .sweet-card .sc-body {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.75);
+    line-height: 1.5;
+  }
+
+  .right-hours {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    text-align: center;
+    line-height: 1.7;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="gradient-bg"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-gold">Thursday · April 23</span>
+  </div>
+
+  <div class="main">
+    <div class="left">
+      <p class="holiday-tag">National Cherry Cheesecake Day</p>
+
+      <h1 class="headline">
+        Life is<br>
+        <em>Sweet</em><br>
+        at Patachou.
+      </h1>
+
+      <div class="divider"></div>
+
+      <p class="body-text">
+        Today we celebrate the most indulgent of desserts — and the simple
+        truth that <strong>every meal deserves a sweet ending</strong>.
+        We craft our pastries and baked goods entirely from scratch, because
+        you deserve the real thing.
+      </p>
+
+      <p class="script-closing">Treat yourself. You've earned it.</p>
+    </div>
+
+    <div class="right">
+      <div class="dessert-icon">🍰</div>
+
+      <div class="sweet-card">
+        <p class="sc-title">Scratch-Made Pastries</p>
+        <p class="sc-body">Baked fresh in-house every morning — ready when you arrive</p>
+      </div>
+
+      <p class="right-hours">
+        Mon–Fri 7am–3pm<br>
+        Sat–Sun 8am–3pm<br>
+        Fishers, IN
+      </p>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · (317) 863-7530 · cafepatachou.com · #CherryCheesecakeDay · #ScratchMade
+    </span>
+  </div>
+</div>
+</body>
+</html>

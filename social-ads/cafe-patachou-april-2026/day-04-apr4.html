@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 4 – Holy Saturday</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-linen); }
+
+  /* Soft watercolor-style gradient bg */
+  .watercolor-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 800px 600px at 20% 30%, rgba(74,124,89,0.08) 0%, transparent 70%),
+      radial-gradient(ellipse 600px 500px at 80% 70%, rgba(181,84,28,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 500px 400px at 50% 0%, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  /* Botanical border - top and left */
+  .botanical-top {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, var(--cp-sage), var(--cp-gold), var(--cp-terracotta), var(--cp-sage));
+  }
+
+  .botanical-bottom {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, var(--cp-sage), var(--cp-gold), var(--cp-terracotta), var(--cp-sage));
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 42px 70px 20px;
+    text-align: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    letter-spacing: 0.06em;
+  }
+
+  .logo-sub {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* Spring decoration */
+  .spring-icons {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    font-size: 48px;
+    letter-spacing: 16px;
+    margin: 0;
+    opacity: 0.5;
+    line-height: 1;
+  }
+
+  /* Main content */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    padding: 0 80px 20px;
+    text-align: center;
+  }
+
+  .holy-badge {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--cp-sage);
+    border: 1.5px solid var(--cp-sage);
+    padding: 8px 24px;
+    border-radius: 2px;
+    margin-bottom: 32px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 68px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 1.05;
+    margin-bottom: 20px;
+  }
+
+  .headline .script {
+    font-family: var(--font-script);
+    font-size: 76px;
+    color: var(--cp-terracotta);
+    display: block;
+    line-height: 1.1;
+  }
+
+  .ornament { font-size: 24px; color: var(--cp-gold); margin: 20px 0; opacity: 0.8; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    max-width: 700px;
+    margin-bottom: 36px;
+  }
+
+  .body-text strong { color: var(--cp-terracotta); font-weight: 700; }
+
+  /* Egg hunt pill */
+  .cta-pill {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 18px 56px;
+    border-radius: 2px;
+  }
+
+  .cta-pill span { color: var(--cp-gold); }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+    padding-bottom: 16px;
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.65; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="watercolor-bg"></div>
+  <div class="botanical-top"></div>
+  <div class="botanical-bottom"></div>
+
+  <div class="header">
+    <div class="logo">Cafe Patachou</div>
+    <div class="logo-sub">Nickel Plate · Fishers, Indiana</div>
+  </div>
+
+  <div class="spring-icons">🌸🌿🐣🌸🌿</div>
+
+  <div class="main">
+    <div class="holy-badge">Holy Saturday · April 4</div>
+
+    <h1 class="headline">
+      Tomorrow's<br>
+      Celebration Starts<br>
+      <span class="script">with Today's Brunch.</span>
+    </h1>
+
+    <div class="ornament">✦ ✦ ✦</div>
+
+    <p class="body-text">
+      Before the Easter egg hunts and family gatherings, fuel up on something
+      truly <strong>made with love</strong>. Scratch-made omelettes, warm pastries,
+      and fresh seasonal soups — exactly what Holy Saturday calls for.
+    </p>
+
+    <div class="cta-pill">Open Today <span>7am – 3pm</span></div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN 46038<br>
+      Mon–Fri 7am–3pm · Sat–Sun 8am–3pm · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

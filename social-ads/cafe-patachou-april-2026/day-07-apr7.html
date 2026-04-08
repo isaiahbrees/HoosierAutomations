@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 7 – National Coffee Cake Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: #2A1506; }
+
+  /* Warm morning glow */
+  .morning-glow {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 700px 500px at 50% 30%, rgba(201,151,58,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse 400px 300px at 80% 80%, rgba(181,84,28,0.12) 0%, transparent 60%);
+  }
+
+  /* Steam wisps (CSS) */
+  .steam-container {
+    position: absolute;
+    top: 80px; left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 16px;
+    z-index: 3;
+    opacity: 0.15;
+  }
+
+  .steam {
+    width: 4px;
+    height: 60px;
+    background: linear-gradient(to top, var(--cp-gold), transparent);
+    border-radius: 2px;
+  }
+
+  /* Full-width header band */
+  .header-band {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.3);
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .date-badge {
+    background: var(--cp-gold);
+    color: var(--cp-dark);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Center content */
+  .center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px 70px;
+  }
+
+  .cake-icon { font-size: 90px; margin-bottom: 16px; }
+
+  .celebration-text {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--cp-gold);
+    margin-bottom: 20px;
+    opacity: 0.9;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 90px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    margin-bottom: 16px;
+  }
+
+  .headline em {
+    color: var(--cp-gold);
+    font-style: italic;
+  }
+
+  .tagline {
+    font-family: var(--font-script);
+    font-size: 44px;
+    color: var(--cp-terracotta);
+    margin-bottom: 36px;
+    line-height: 1.3;
+  }
+
+  .gold-rule {
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+    margin: 0 auto 36px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.82);
+    line-height: 1.75;
+    max-width: 680px;
+    margin-bottom: 36px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  /* Info row */
+  .info-row {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .info-item {
+    text-align: center;
+  }
+
+  .info-item .label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    opacity: 0.7;
+  }
+
+  .info-item .value {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--cp-cream);
+  }
+
+  .info-sep { width: 1px; height: 40px; background: rgba(201,151,58,0.3); }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.4);
+    border-top: 1px solid rgba(201,151,58,0.25);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="morning-glow"></div>
+
+  <div class="header-band">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-badge">April 7 · Coffee Cake Day</span>
+  </div>
+
+  <div class="center">
+    <div class="cake-icon">🎂</div>
+    <p class="celebration-text">National Coffee Cake Day</p>
+
+    <h1 class="headline">
+      Baked<br>
+      <em>Fresh</em><br>
+      Every<br>
+      Morning.
+    </h1>
+
+    <p class="tagline">That's our promise.</p>
+
+    <div class="gold-rule"></div>
+
+    <p class="body-text">
+      Every pastry, every loaf, every crumb — made <strong>from scratch</strong>,
+      in-house, daily. Because great mornings start with something
+      warm from the oven.
+    </p>
+
+    <div class="info-row">
+      <div class="info-item">
+        <p class="label">Open Daily</p>
+        <p class="value">7am – 3pm</p>
+      </div>
+      <div class="info-sep"></div>
+      <div class="info-item">
+        <p class="label">Location</p>
+        <p class="value">Fishers, IN</p>
+      </div>
+      <div class="info-sep"></div>
+      <div class="info-item">
+        <p class="label">Website</p>
+        <p class="value">cafepatachou.com</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · (317) 863-7530<br>
+      #CafePatachou · #CoffeeCakeDay · #ScratchMade
+    </span>
+  </div>
+</div>
+</body>
+</html>

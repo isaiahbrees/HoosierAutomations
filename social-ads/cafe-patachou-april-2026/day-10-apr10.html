@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 10 – National Cinnamon Crescent Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-espresso); }
+
+  /* Warm sunrise gradient */
+  .sunrise-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(
+      160deg,
+      #3D1A06 0%,
+      var(--cp-espresso) 30%,
+      #4A2010 60%,
+      #2A1008 100%
+    );
+  }
+
+  /* Top golden arc */
+  .arc {
+    position: absolute;
+    width: 1200px; height: 600px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,151,58,0.15);
+    top: -320px; left: -60px;
+  }
+
+  .arc-2 {
+    position: absolute;
+    width: 900px; height: 450px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,151,58,0.1);
+    top: -220px; left: 90px;
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.04em;
+  }
+
+  .date-chip {
+    background: rgba(201,151,58,0.15);
+    border: 1px solid rgba(201,151,58,0.4);
+    color: var(--cp-gold);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Two-column main */
+  .main-columns {
+    flex: 1;
+    display: flex;
+    position: relative;
+    z-index: 5;
+  }
+
+  .col-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 50px 40px 70px;
+    border-right: 1px solid rgba(201,151,58,0.15);
+  }
+
+  .day-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+    opacity: 0.8;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 72px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.92;
+    margin-bottom: 20px;
+  }
+
+  .headline .gold { color: var(--cp-gold); }
+  .headline .italic { font-style: italic; }
+
+  .divider {
+    width: 60px; height: 2px;
+    background: var(--cp-terracotta);
+    margin-bottom: 28px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.78);
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  .cta {
+    display: inline-block;
+    background: var(--cp-terracotta);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 2px;
+  }
+
+  .col-right {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .crescent-icon { font-size: 120px; line-height: 1; }
+
+  .script-quote {
+    font-family: var(--font-script);
+    font-size: 36px;
+    color: var(--cp-gold);
+    line-height: 1.3;
+  }
+
+  .features {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+  }
+
+  .feature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(248,241,228,0.06);
+    border: 1px solid rgba(248,241,228,0.08);
+    padding: 12px 18px;
+    border-radius: 2px;
+    text-align: left;
+  }
+
+  .feature .f-icon { font-size: 22px; }
+
+  .feature p {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(248,241,228,0.8);
+    line-height: 1.4;
+  }
+
+  .feature p strong { color: var(--cp-cream); font-weight: 700; }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.35);
+    border-top: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="sunrise-bg"></div>
+  <div class="arc"></div>
+  <div class="arc-2"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-chip">Apr 10 · Cinnamon Crescent Day</span>
+  </div>
+
+  <div class="main-columns">
+    <div class="col-left">
+      <p class="day-label">National Cinnamon Crescent Day</p>
+
+      <h1 class="headline">
+        Wake Up<br>
+        to<br>
+        <span class="gold italic">Something</span><br>
+        Warm.
+      </h1>
+
+      <div class="divider"></div>
+
+      <p class="body-text">
+        There's nothing like the smell of <strong>warm pastry</strong>
+        fresh from the oven on a Friday morning. We bake
+        from scratch, every single day, because you deserve
+        the best possible start.
+      </p>
+
+      <div class="cta">Order Today</div>
+    </div>
+
+    <div class="col-right">
+      <div class="crescent-icon">🥐</div>
+      <p class="script-quote">"Buttery.<br>Flaky.<br>Perfect."</p>
+      <div class="features">
+        <div class="feature">
+          <span class="f-icon">🌾</span>
+          <p><strong>Scratch-made</strong> daily in-house</p>
+        </div>
+        <div class="feature">
+          <span class="f-icon">🌿</span>
+          <p><strong>Local & organic</strong> ingredients</p>
+        </div>
+        <div class="feature">
+          <span class="f-icon">🕖</span>
+          <p>Ready by <strong>7am weekdays</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN · cafepatachou.com<br>
+      #CinnamonCrescentDay · #ScratchMade · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>

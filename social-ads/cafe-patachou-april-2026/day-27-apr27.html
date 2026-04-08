@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 27 – When Lunch Becomes an Experience</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-dark); flex-direction: column; }
+
+  /* Luxury dark bg */
+  .luxury-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, #100806 0%, var(--cp-dark) 50%, #1A0C06 100%);
+  }
+
+  /* Gold accent lines */
+  .accent-line-top {
+    position: absolute;
+    top: 80px; left: 60px; right: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201,151,58,0.4), transparent);
+  }
+
+  .accent-line-bottom {
+    position: absolute;
+    bottom: 80px; left: 60px; right: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201,151,58,0.4), transparent);
+  }
+
+  /* Center gold circle */
+  .gold-circle {
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,151,58,0.08);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 28px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.15);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.06em;
+  }
+
+  .monday-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(248,241,228,0.5);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Center content */
+  .center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px 80px;
+  }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    opacity: 0.85;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 88px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    margin-bottom: 14px;
+  }
+
+  .headline .gold-italic { color: var(--cp-gold); font-style: italic; }
+
+  .headline .small-line {
+    font-size: 50px;
+    font-weight: 400;
+    font-style: italic;
+    color: rgba(248,241,228,0.5);
+    display: block;
+    margin-top: 10px;
+  }
+
+  .gold-rule {
+    width: 100px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+    margin: 30px auto;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.8);
+    line-height: 1.75;
+    max-width: 720px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  /* Menu row */
+  .menu-row {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .menu-sep { width: 1px; height: 48px; background: rgba(201,151,58,0.2); }
+
+  .menu-item {
+    text-align: center;
+  }
+
+  .menu-item .m-icon { font-size: 28px; margin-bottom: 6px; }
+
+  .menu-item .m-name {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    margin-bottom: 3px;
+  }
+
+  .menu-item .m-desc {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: rgba(248,241,228,0.5);
+    font-style: italic;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.5);
+    border-top: 1px solid rgba(201,151,58,0.15);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.45); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="luxury-bg"></div>
+  <div class="accent-line-top"></div>
+  <div class="accent-line-bottom"></div>
+  <div class="gold-circle"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="monday-tag">Monday · April 27</span>
+  </div>
+
+  <div class="center">
+    <p class="eyebrow">National Prime Rib Day · April 27</p>
+
+    <h1 class="headline">
+      When Lunch<br>
+      Becomes an<br>
+      <span class="gold-italic">Experience.</span>
+      <span class="small-line">That's every day at Patachou.</span>
+    </h1>
+
+    <div class="gold-rule"></div>
+
+    <p class="body-text">
+      We believe lunch should never be an afterthought.
+      Every plate is crafted with <strong>premium, locally sourced ingredients</strong>
+      and prepared entirely from scratch. Monday through Friday,
+      come experience what lunch is meant to be.
+    </p>
+
+    <div class="menu-row">
+      <div class="menu-item">
+        <div class="m-icon">🥩</div>
+        <p class="m-name">Savory Mains</p>
+        <p class="m-desc">Scratch-made daily</p>
+      </div>
+      <div class="menu-sep"></div>
+      <div class="menu-item">
+        <div class="m-icon">🥗</div>
+        <p class="m-name">Fresh Salads</p>
+        <p class="m-desc">Seasonal greens</p>
+      </div>
+      <div class="menu-sep"></div>
+      <div class="menu-item">
+        <div class="m-icon">🍵</div>
+        <p class="m-name">House Soups</p>
+        <p class="m-desc">Made in-house</p>
+      </div>
+      <div class="menu-sep"></div>
+      <div class="menu-item">
+        <div class="m-icon">🥪</div>
+        <p class="m-name">Sandwiches</p>
+        <p class="m-desc">On fresh-baked bread</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Mon–Fri 7am–3pm · (317) 863-7530 · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

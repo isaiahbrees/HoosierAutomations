@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 28 – Find Us at Nickel Plate, Fishers</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-linen); flex-direction: column; }
+
+  /* Map grid bg */
+  .map-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(92,51,23,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(92,51,23,0.05) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+
+  /* Location pin dot */
+  .pin-dot {
+    position: absolute;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--cp-terracotta);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 0 15px rgba(181,84,28,0.1), 0 0 0 30px rgba(181,84,28,0.05);
+    z-index: 3;
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-espresso);
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .date-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  /* Content */
+  .content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Left info card */
+  .info-card {
+    width: 480px;
+    background: white;
+    margin: 50px 0 50px 70px;
+    padding: 50px 50px;
+    box-shadow: 0 4px 30px rgba(92,51,23,0.1);
+    border-top: 6px solid var(--cp-terracotta);
+  }
+
+  .card-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .location-headline {
+    font-family: var(--font-serif);
+    font-size: 46px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+
+  .divider { width: 50px; height: 2px; background: var(--cp-gold); margin-bottom: 24px; }
+
+  .location-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .info-row {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .info-row .i-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+
+  .info-row .i-text {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--cp-espresso);
+    line-height: 1.5;
+  }
+
+  .info-row .i-text strong { font-weight: 700; color: var(--cp-terracotta); }
+
+  /* Right side */
+  .right-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    text-align: center;
+  }
+
+  .pin-icon { font-size: 80px; margin-bottom: 20px; }
+
+  .right-headline {
+    font-family: var(--font-serif);
+    font-size: 44px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .right-headline em { font-style: italic; color: var(--cp-terracotta); }
+
+  .right-body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.7;
+    opacity: 0.75;
+    margin-bottom: 24px;
+  }
+
+  .website-pill {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 14px 32px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="map-grid"></div>
+  <div class="pin-dot"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-tag">Tuesday · April 28</span>
+  </div>
+
+  <div class="content">
+    <div class="info-card">
+      <p class="card-label">📍 Find Us · Fishers, Indiana</p>
+
+      <h2 class="location-headline">
+        Cafe Patachou<br>
+        Nickel Plate<br>
+        District
+      </h2>
+
+      <div class="divider"></div>
+
+      <div class="location-info">
+        <div class="info-row">
+          <span class="i-icon">🏠</span>
+          <p class="i-text"><strong>Address</strong><br>8654 E 116th St<br>Fishers, IN 46038</p>
+        </div>
+        <div class="info-row">
+          <span class="i-icon">🕖</span>
+          <p class="i-text"><strong>Hours</strong><br>Mon–Fri: 7am–3pm<br>Sat–Sun: 8am–3pm</p>
+        </div>
+        <div class="info-row">
+          <span class="i-icon">📞</span>
+          <p class="i-text"><strong>Phone</strong><br>(317) 863-7530</p>
+        </div>
+        <div class="info-row">
+          <span class="i-icon">🌐</span>
+          <p class="i-text"><strong>Website</strong><br>cafepatachou.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="pin-icon">📍</div>
+      <h3 class="right-headline">
+        Your Favorite<br>
+        <em>All-Day Cafe</em><br>
+        is Here.
+      </h3>
+      <p class="right-body">
+        Award-winning breakfast and lunch,<br>
+        made entirely from scratch.<br>
+        Come see us this week.
+      </p>
+      <div class="website-pill">cafepatachou.com</div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      Nickel Plate District · 8654 E 116th St · #CafePatachou · #Fishers · #HamiltonCounty
+    </span>
+  </div>
+</div>
+</body>
+</html>

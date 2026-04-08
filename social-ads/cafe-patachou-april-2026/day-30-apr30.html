@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 30 – Thank You, April!</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-espresso); flex-direction: column; }
+
+  /* Rich layered bg */
+  .rich-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(150deg, #3D1A06 0%, var(--cp-espresso) 45%, #2A1206 100%);
+  }
+
+  /* Gold rays */
+  .gold-rays {
+    position: absolute; inset: 0;
+    background:
+      repeating-conic-gradient(
+        from 0deg at 50% 50%,
+        transparent 0deg,
+        rgba(201,151,58,0.015) 1deg,
+        transparent 2deg
+      );
+  }
+
+  /* Center glow */
+  .center-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,151,58,0.1) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Gold border frame */
+  .frame-outer {
+    position: absolute;
+    top: 50px; left: 50px; right: 50px; bottom: 50px;
+    border: 1px solid rgba(201,151,58,0.2);
+    pointer-events: none;
+    z-index: 3;
+  }
+
+  .frame-inner {
+    position: absolute;
+    top: 60px; left: 60px; right: 60px; bottom: 60px;
+    border: 1px solid rgba(201,151,58,0.1);
+    pointer-events: none;
+    z-index: 3;
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 26px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.06em;
+  }
+
+  .month-end {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+
+  /* Center content */
+  .center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px 90px;
+  }
+
+  .celebration-icons { font-size: 50px; letter-spacing: 16px; margin-bottom: 20px; }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    opacity: 0.85;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 86px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    margin-bottom: 10px;
+  }
+
+  .headline .gold { color: var(--cp-gold); }
+  .headline em { font-style: italic; }
+
+  .script-thanks {
+    font-family: var(--font-script);
+    font-size: 56px;
+    color: var(--cp-gold);
+    margin-bottom: 32px;
+    line-height: 1.2;
+  }
+
+  .gold-rule {
+    width: 120px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+    margin: 0 auto 32px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.85);
+    line-height: 1.7;
+    max-width: 720px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  /* May preview */
+  .may-preview {
+    background: rgba(201,151,58,0.12);
+    border: 1.5px solid rgba(201,151,58,0.35);
+    padding: 20px 50px;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    border-radius: 2px;
+  }
+
+  .may-preview .m-icon { font-size: 32px; }
+
+  .may-preview .m-text {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: left;
+    line-height: 1.6;
+  }
+
+  .may-preview .m-text span {
+    display: block;
+    font-weight: 300;
+    font-size: 13px;
+    color: rgba(248,241,228,0.65);
+    text-transform: none;
+    letter-spacing: 0.04em;
+    margin-top: 3px;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.4);
+    border-top: 1px solid rgba(201,151,58,0.25);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="rich-bg"></div>
+  <div class="gold-rays"></div>
+  <div class="center-glow"></div>
+  <div class="frame-outer"></div>
+  <div class="frame-inner"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="month-end">April 30 · Last Day of Brunch Month</span>
+  </div>
+
+  <div class="center">
+    <div class="celebration-icons">🌸 ✨ 🥐 ✨ 🌸</div>
+
+    <p class="eyebrow">End of April · National Brunch Month</p>
+
+    <h1 class="headline">
+      April was<br>
+      <em><span class="gold">Delicious.</span></em>
+    </h1>
+
+    <p class="script-thanks">Thank you, Fishers.</p>
+
+    <div class="gold-rule"></div>
+
+    <p class="body-text">
+      30 days of <strong>scratch-made breakfasts and lunches</strong>,
+      local ingredients, warm pastries, and unforgettable omelettes.
+      Thank you to every guest who made April beautiful.
+      We can't wait to do it all again in May.
+    </p>
+
+    <div class="may-preview">
+      <span class="m-icon">🌼</span>
+      <div class="m-text">
+        May is just around the corner
+        <span>Fresh seasonal menu · New flavors · Same scratch-made promise</span>
+      </div>
+      <span class="m-icon">☕</span>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Mon–Fri 7am–3pm · Sat–Sun 8am–3pm · cafepatachou.com · #ThankYouApril
+    </span>
+  </div>
+</div>
+</body>
+</html>
