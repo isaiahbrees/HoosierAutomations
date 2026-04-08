@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 16 – National Eggs Benedict Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-cream); flex-direction: column; }
+
+  /* Elegant pattern */
+  .elegant-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 700px 500px at 50% 50%, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  /* Gold corner frames */
+  .corner-tl {
+    position: absolute;
+    top: 80px; left: 60px;
+    width: 60px; height: 60px;
+    border-top: 2px solid var(--cp-gold);
+    border-left: 2px solid var(--cp-gold);
+    z-index: 5;
+  }
+
+  .corner-tr {
+    position: absolute;
+    top: 80px; right: 60px;
+    width: 60px; height: 60px;
+    border-top: 2px solid var(--cp-gold);
+    border-right: 2px solid var(--cp-gold);
+    z-index: 5;
+  }
+
+  .corner-bl {
+    position: absolute;
+    bottom: 80px; left: 60px;
+    width: 60px; height: 60px;
+    border-bottom: 2px solid var(--cp-gold);
+    border-left: 2px solid var(--cp-gold);
+    z-index: 5;
+  }
+
+  .corner-br {
+    position: absolute;
+    bottom: 80px; right: 60px;
+    width: 60px; height: 60px;
+    border-bottom: 2px solid var(--cp-gold);
+    border-right: 2px solid var(--cp-gold);
+    z-index: 5;
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 26px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--cp-espresso);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.06em;
+  }
+
+  .date-gold {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  /* Center */
+  .center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 6;
+    text-align: center;
+    padding: 20px 80px;
+  }
+
+  .egg-icon { font-size: 80px; margin-bottom: 12px; }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+    background: var(--cp-espresso);
+    padding: 8px 24px;
+    border-radius: 2px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 96px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.88;
+    margin-bottom: 8px;
+  }
+
+  .sub {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 46px;
+    color: var(--cp-terracotta);
+    margin-bottom: 32px;
+    line-height: 1.2;
+  }
+
+  .gold-bar {
+    width: 80px; height: 2px;
+    background: var(--cp-gold);
+    margin: 0 auto 32px;
+  }
+
+  .dish-description {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--cp-espresso);
+    opacity: 0.65;
+    line-height: 1.5;
+    max-width: 620px;
+    margin-bottom: 32px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    max-width: 680px;
+    margin-bottom: 32px;
+    opacity: 0.8;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-terracotta); opacity: 1; }
+
+  /* Hours box */
+  .hours-elegant {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    border-top: 1px solid rgba(92,51,23,0.15);
+    border-bottom: 1px solid rgba(92,51,23,0.15);
+    padding: 16px 0;
+  }
+
+  .hours-elegant .h-item {
+    text-align: center;
+  }
+
+  .hours-elegant .h-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .hours-elegant .h-value {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+  }
+
+  .h-sep { width: 1px; height: 36px; background: rgba(92,51,23,0.2); }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 3px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="elegant-bg"></div>
+  <div class="corner-tl"></div>
+  <div class="corner-tr"></div>
+  <div class="corner-bl"></div>
+  <div class="corner-br"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-gold">Thursday · April 16</span>
+  </div>
+
+  <div class="center">
+    <div class="egg-icon">🍳</div>
+    <div class="holiday-tag">National Eggs Benedict Day</div>
+
+    <h1 class="headline">Our Eggs<br>Benedict.</h1>
+    <p class="sub">A Legend.</p>
+
+    <div class="gold-bar"></div>
+
+    <p class="dish-description">
+      English muffin · Canadian bacon · poached egg · hollandaise sauce.
+      A brunch classic, perfected from scratch.
+    </p>
+
+    <p class="body-text">
+      Eggs Benedict is the pinnacle of the brunch experience — and we make ours
+      entirely <strong>from scratch</strong> with premium ingredients every morning.
+      Come celebrate National Eggs Benedict Day the right way.
+    </p>
+
+    <div class="hours-elegant">
+      <div class="h-item">
+        <p class="h-label">Weekday Hours</p>
+        <p class="h-value">7am – 3pm</p>
+      </div>
+      <div class="h-sep"></div>
+      <div class="h-item">
+        <p class="h-label">Weekend Hours</p>
+        <p class="h-value">8am – 3pm</p>
+      </div>
+      <div class="h-sep"></div>
+      <div class="h-item">
+        <p class="h-label">Location</p>
+        <p class="h-value">Fishers, IN</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · (317) 863-7530 · cafepatachou.com · #EggsBenedict · #BrunchMonth
+    </span>
+  </div>
+</div>
+</body>
+</html>

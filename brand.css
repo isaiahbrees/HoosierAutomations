@@ -1,0 +1,86 @@
+/* ============================================================
+   CAFE PATACHOU — Brand Stylesheet
+   Fishers, IN | April 2026 Social Media Ads
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Dancing+Script:wght@500;700&display=swap');
+
+/* === BRAND TOKENS === */
+:root {
+  --cp-espresso:   #5C3317;   /* Deep espresso brown — primary */
+  --cp-terracotta: #B5541C;   /* Warm terracotta — accent */
+  --cp-cream:      #F8F1E4;   /* Warm cream — background */
+  --cp-gold:       #C9973A;   /* Toasted gold — highlight */
+  --cp-sage:       #4A7C59;   /* Sage green — organic accent */
+  --cp-dark:       #1A1108;   /* Near black — text */
+  --cp-mist:       #E8DDD0;   /* Light warm mist */
+  --cp-rust:       #8B3A1E;   /* Deep rust */
+  --cp-linen:      #FAF6F0;   /* Off-white linen */
+
+  --font-serif:  'Playfair Display', Georgia, serif;
+  --font-sans:   'Lato', Helvetica, sans-serif;
+  --font-script: 'Dancing Script', cursive;
+}
+
+/* === AD BASE === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.ad {
+  width: 1080px;
+  height: 1080px;
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  background: var(--cp-cream);
+  display: flex;
+  flex-direction: column;
+}
+
+/* === FOOTER STRIP === */
+.ad-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 22px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.ad-footer .brand-name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.05em;
+}
+
+.ad-footer .brand-details {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-align: right;
+  line-height: 1.6;
+}
+
+/* === UTILITY CLASSES === */
+.text-espresso   { color: var(--cp-espresso); }
+.text-terracotta { color: var(--cp-terracotta); }
+.text-cream      { color: var(--cp-cream); }
+.text-gold       { color: var(--cp-gold); }
+.text-sage       { color: var(--cp-sage); }
+.text-dark       { color: var(--cp-dark); }
+
+.bg-espresso     { background: var(--cp-espresso); }
+.bg-terracotta   { background: var(--cp-terracotta); }
+.bg-cream        { background: var(--cp-cream); }
+.bg-gold         { background: var(--cp-gold); }
+.bg-sage         { background: var(--cp-sage); }
+.bg-dark         { background: var(--cp-dark); }
+.bg-linen        { background: var(--cp-linen); }
+
+.font-serif   { font-family: var(--font-serif); }
+.font-sans    { font-family: var(--font-sans); }
+.font-script  { font-family: var(--font-script); }

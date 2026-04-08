@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 5 – Easter Sunday</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-espresso); }
+
+  /* Layered radial burst */
+  .radial-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 900px 900px at 50% 50%, rgba(201,151,58,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 600px 400px at 80% 20%, rgba(74,124,89,0.1) 0%, transparent 50%),
+      radial-gradient(ellipse 500px 600px at 20% 80%, rgba(181,84,28,0.1) 0%, transparent 50%);
+  }
+
+  /* Easter egg shapes - decorative circles */
+  .egg-1 { position: absolute; width: 200px; height: 260px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: rgba(201,151,58,0.08); top: -40px; right: 100px; transform: rotate(15deg); }
+  .egg-2 { position: absolute; width: 150px; height: 200px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: rgba(74,124,89,0.07); bottom: 100px; left: 60px; transform: rotate(-20deg); }
+  .egg-3 { position: absolute; width: 100px; height: 130px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: rgba(248,241,228,0.06); top: 200px; left: -30px; transform: rotate(10deg); }
+
+  /* Center card */
+  .center-card {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 860px;
+    text-align: center;
+    z-index: 10;
+  }
+
+  .easter-icon { font-size: 64px; margin-bottom: 20px; display: block; }
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 100px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.9;
+    margin-bottom: 12px;
+  }
+
+  .headline .sub {
+    font-size: 56px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--cp-gold);
+    display: block;
+    margin-top: 12px;
+  }
+
+  .gold-rule {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+    margin: 32px auto;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.85);
+    line-height: 1.75;
+    max-width: 680px;
+    margin: 0 auto 36px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  .hours-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(201,151,58,0.15);
+    border: 1.5px solid rgba(201,151,58,0.5);
+    padding: 16px 44px;
+    border-radius: 2px;
+  }
+
+  .hours-box p {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* Top brand strip */
+  .top-strip {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    z-index: 20;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.06em;
+  }
+
+  .social {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(248,241,228,0.5);
+    letter-spacing: 0.1em;
+  }
+
+  /* Bottom strip */
+  .bottom-strip {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    z-index: 20;
+    padding: 18px 60px;
+    background: rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .bottom-strip .location {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--cp-cream);
+    opacity: 0.7;
+    letter-spacing: 0.05em;
+  }
+
+  .bottom-strip .website {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.08em;
+  }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="radial-bg"></div>
+  <div class="egg-1"></div>
+  <div class="egg-2"></div>
+  <div class="egg-3"></div>
+
+  <div class="top-strip">
+    <span class="logo">Cafe Patachou</span>
+    <span class="social">@cafepatachou · #EasterBrunch</span>
+  </div>
+
+  <div class="center-card">
+    <span class="easter-icon">🐣</span>
+    <p class="holiday-label">Easter Sunday · April 5, 2026</p>
+
+    <h1 class="headline">
+      Happy<br>
+      Easter.
+      <span class="sub">Brunch is on us.</span>
+    </h1>
+
+    <div class="gold-rule"></div>
+
+    <p class="body-text">
+      Gather your people and celebrate with a <strong>world-class Easter brunch</strong>.
+      Made entirely from scratch with locally sourced, seasonal ingredients.
+      Because Easter morning deserves to be extraordinary.
+    </p>
+
+    <div class="hours-box">
+      <p>🌷 Easter Sunday &nbsp;·&nbsp; Open 8am – 3pm</p>
+    </div>
+  </div>
+
+  <div class="bottom-strip">
+    <span class="location">8654 E 116th St · Fishers, IN 46038 · (317) 863-7530</span>
+    <span class="website">cafepatachou.com</span>
+  </div>
+</div>
+</body>
+</html>

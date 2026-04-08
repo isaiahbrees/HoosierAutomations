@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 24 – National Pigs in a Blanket Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-gold); flex-direction: column; }
+
+  /* Warm texture */
+  .warm-texture {
+    position: absolute; inset: 0;
+    background: linear-gradient(150deg, #D4A030 0%, #C9973A 50%, #B88525 100%);
+  }
+
+  /* Big rotated text bg */
+  .bg-giant-text {
+    position: absolute;
+    font-family: var(--font-serif);
+    font-size: 200px;
+    font-weight: 900;
+    color: rgba(0,0,0,0.05);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-10deg);
+    white-space: nowrap;
+    user-select: none;
+  }
+
+  /* Black top bar */
+  .top-bar {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-dark);
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .date-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 20px 70px;
+  }
+
+  .food-icon { font-size: 86px; margin-bottom: 12px; }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-dark);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    opacity: 0.65;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 96px;
+    font-weight: 900;
+    color: var(--cp-dark);
+    line-height: 0.88;
+    margin-bottom: 16px;
+  }
+
+  .tagline {
+    font-family: var(--font-script);
+    font-size: 48px;
+    color: var(--cp-espresso);
+    margin-bottom: 34px;
+    opacity: 0.8;
+  }
+
+  .dark-rule {
+    width: 80px; height: 2px;
+    background: var(--cp-dark);
+    margin: 0 auto 34px;
+    opacity: 0.4;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--cp-dark);
+    line-height: 1.7;
+    max-width: 680px;
+    margin-bottom: 38px;
+    opacity: 0.8;
+  }
+
+  .body-text strong { font-weight: 700; opacity: 1; color: var(--cp-espresso); }
+
+  /* Open block */
+  .open-block {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .open-box {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    padding: 16px 36px;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .open-box .sub {
+    display: block;
+    font-weight: 300;
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 2px;
+    text-transform: none;
+    letter-spacing: 0.04em;
+  }
+
+  .url-box {
+    background: rgba(0,0,0,0.12);
+    color: var(--cp-dark);
+    padding: 16px 28px;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    opacity: 0.7;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-dark);
+    border-top: none;
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="warm-texture"></div>
+  <div class="bg-giant-text">WRAP</div>
+
+  <div class="top-bar">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-tag">Friday · April 24</span>
+  </div>
+
+  <div class="main">
+    <div class="food-icon">🌯</div>
+    <p class="holiday-tag">National Pigs in a Blanket Day</p>
+
+    <h1 class="headline">
+      Wrapped<br>
+      in Comfort.
+    </h1>
+
+    <p class="tagline">Cozy food for a Friday.</p>
+
+    <div class="dark-rule"></div>
+
+    <p class="body-text">
+      We love every food that feels like a warm hug — which is why we put
+      <strong>heart into everything</strong> we make. From flaky pastries to
+      hearty omelettes, Cafe Patachou is your cozy corner of Fishers.
+    </p>
+
+    <div class="open-block">
+      <div class="open-box">
+        Open Today
+        <span>7am – 3pm</span>
+      </div>
+      <div class="url-box">cafepatachou.com</div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN 46038 · #PigsInABlanketDay · #CafePatachou · #Brunch
+    </span>
+  </div>
+</div>
+</body>
+</html>

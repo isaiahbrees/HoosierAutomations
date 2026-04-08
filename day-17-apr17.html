@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 17 – Made From Scratch, Every Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-terracotta); flex-direction: column; }
+
+  /* Subtle texture */
+  .texture-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, #C06020 0%, var(--cp-terracotta) 50%, #9E4818 100%);
+  }
+
+  /* Diagonal lines */
+  .diag-lines {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 60px,
+      rgba(0,0,0,0.03) 60px,
+      rgba(0,0,0,0.03) 61px
+    );
+  }
+
+  /* Big circle in bg */
+  .bg-circle {
+    position: absolute;
+    width: 900px; height: 900px;
+    border-radius: 50%;
+    border: 1px solid rgba(248,241,228,0.08);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .bg-circle-2 {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    border: 1px solid rgba(248,241,228,0.06);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Top strip */
+  .top-strip {
+    position: relative;
+    z-index: 10;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(248,241,228,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .day-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(248,241,228,0.65);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 20px 80px;
+  }
+
+  .process-icons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+    font-size: 36px;
+  }
+
+  .process-icons .arrow {
+    font-size: 20px;
+    color: rgba(248,241,228,0.5);
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 88px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    margin-bottom: 16px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-gold); }
+
+  .sub {
+    font-family: var(--font-script);
+    font-size: 50px;
+    color: rgba(248,241,228,0.75);
+    margin-bottom: 36px;
+  }
+
+  .cream-rule {
+    width: 80px; height: 2px;
+    background: rgba(248,241,228,0.4);
+    margin: 0 auto 36px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.88);
+    line-height: 1.7;
+    max-width: 700px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: var(--cp-cream); font-weight: 700; }
+
+  /* CTA block */
+  .cta-block {
+    display: flex;
+    gap: 16px;
+  }
+
+  .cta-primary {
+    background: var(--cp-cream);
+    color: var(--cp-terracotta);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 16px 40px;
+    border-radius: 2px;
+  }
+
+  .cta-outline {
+    background: transparent;
+    border: 2px solid rgba(248,241,228,0.5);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 16px 40px;
+    border-radius: 2px;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.3);
+    border-top: 1px solid rgba(248,241,228,0.15);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.55); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="texture-bg"></div>
+  <div class="diag-lines"></div>
+  <div class="bg-circle"></div>
+  <div class="bg-circle-2"></div>
+
+  <div class="top-strip">
+    <span class="logo">Cafe Patachou</span>
+    <span class="day-tag">Friday · April 17</span>
+  </div>
+
+  <div class="main">
+    <div class="process-icons">
+      <span>🌿</span>
+      <span class="arrow">→</span>
+      <span>👨‍🍳</span>
+      <span class="arrow">→</span>
+      <span>🍳</span>
+      <span class="arrow">→</span>
+      <span>🍽️</span>
+    </div>
+
+    <h1 class="headline">
+      Made From<br>
+      <em>Scratch,</em><br>
+      Every Day.
+    </h1>
+
+    <p class="sub">No exceptions.</p>
+
+    <div class="cream-rule"></div>
+
+    <p class="body-text">
+      We don't cut corners. We don't take shortcuts.
+      From the first ingredient to the last garnish,
+      <strong>everything is made fresh</strong>, in-house, daily —
+      because that's the only way we know how to cook.
+    </p>
+
+    <div class="cta-block">
+      <div class="cta-primary">Visit Us Today</div>
+      <div class="cta-outline">cafepatachou.com</div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN · Mon–Fri 7am · Sat–Sun 8am · #ScratchMade · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>

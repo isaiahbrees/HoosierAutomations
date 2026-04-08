@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 21 – National Chickpea Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-sage); flex-direction: column; }
+
+  /* Leaf pattern */
+  .leaf-bg {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 5% 95%, rgba(248,241,228,0.06) 80px, transparent 80px),
+      radial-gradient(circle at 95% 5%, rgba(248,241,228,0.05) 100px, transparent 100px),
+      radial-gradient(circle at 50% 50%, rgba(201,151,58,0.05) 300px, transparent 300px);
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.2);
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .date-chip {
+    background: var(--cp-gold);
+    color: var(--cp-dark);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Two-row layout */
+  .top-section {
+    position: relative;
+    z-index: 5;
+    padding: 40px 70px 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-bottom: 1px solid rgba(248,241,228,0.15);
+  }
+
+  .big-icon { font-size: 100px; }
+
+  .top-text {}
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .top-headline {
+    font-family: var(--font-serif);
+    font-size: 68px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.9;
+  }
+
+  .top-headline em { font-style: italic; color: var(--cp-gold); }
+
+  /* Bottom section */
+  .bottom-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    padding: 30px 70px;
+  }
+
+  .script-accent {
+    font-family: var(--font-script);
+    font-size: 48px;
+    color: rgba(248,241,228,0.65);
+    margin-bottom: 24px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.88);
+    line-height: 1.75;
+    max-width: 800px;
+    margin-bottom: 32px;
+  }
+
+  .body-text strong { color: var(--cp-cream); font-weight: 700; }
+
+  /* Value pillars */
+  .pillars {
+    display: flex;
+    gap: 14px;
+  }
+
+  .pillar {
+    flex: 1;
+    background: rgba(0,0,0,0.2);
+    border: 1px solid rgba(248,241,228,0.12);
+    padding: 20px 16px;
+    text-align: center;
+    border-radius: 2px;
+  }
+
+  .pillar .p-icon { font-size: 26px; margin-bottom: 8px; }
+
+  .pillar .p-text {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.25);
+    border-top: 1px solid rgba(248,241,228,0.15);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.55); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="leaf-bg"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-chip">Apr 21 · National Chickpea Day</span>
+  </div>
+
+  <div class="top-section">
+    <div class="big-icon">🫘</div>
+    <div class="top-text">
+      <p class="holiday-label">National Chickpea Day</p>
+      <h1 class="top-headline">
+        Plant-Powered,<br>
+        <em>Scratch-Made.</em>
+      </h1>
+    </div>
+  </div>
+
+  <div class="bottom-section">
+    <p class="script-accent">Real food. Real ingredients.</p>
+
+    <p class="body-text">
+      We celebrate <strong>every ingredient</strong> that makes our menu extraordinary.
+      Whether it's a humble chickpea or a hand-selected local egg, we treat every
+      component of your meal with the same care and respect. That's the Patachou
+      promise — honest, delicious, scratch-made food.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="p-icon">🌿</div>
+        <p class="p-text">Locally Sourced</p>
+      </div>
+      <div class="pillar">
+        <div class="p-icon">🌾</div>
+        <p class="p-text">From Scratch</p>
+      </div>
+      <div class="pillar">
+        <div class="p-icon">🌱</div>
+        <p class="p-text">Organic When Possible</p>
+      </div>
+      <div class="pillar">
+        <div class="p-icon">❤️</div>
+        <p class="p-text">Made with Care</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Mon–Fri 7am–3pm · Sat–Sun 8am–3pm · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

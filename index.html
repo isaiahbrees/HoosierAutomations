@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Patachou — April 2026 Social Media Ads</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --espresso: #5C3317;
+    --terracotta: #B5541C;
+    --cream: #F8F1E4;
+    --gold: #C9973A;
+    --sage: #4A7C59;
+    --dark: #1A1108;
+    --mist: #E8DDD0;
+  }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background: #0F0A06;
+    color: var(--cream);
+    min-height: 100vh;
+  }
+
+  /* Hero header */
+  .hero {
+    background: linear-gradient(135deg, var(--dark) 0%, #1E0D04 50%, var(--dark) 100%);
+    border-bottom: 2px solid rgba(201,151,58,0.3);
+    padding: 60px 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 800px 400px at 50% 50%, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  .hero-business {
+    font-family: 'Lato', sans-serif;
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    opacity: 0.85;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--cream);
+    line-height: 1.0;
+    margin-bottom: 10px;
+    position: relative;
+  }
+
+  .hero h1 em { font-style: italic; color: var(--gold); }
+
+  .hero-sub {
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.65);
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 20px auto 0;
+    position: relative;
+  }
+
+  .hero-sub strong { color: var(--gold); font-weight: 700; }
+
+  /* Stats bar */
+  .stats-bar {
+    background: rgba(201,151,58,0.1);
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+    padding: 20px 80px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat .s-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--gold);
+  }
+
+  .stat .s-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(248,241,228,0.55);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .stat-sep { width: 1px; height: 40px; background: rgba(201,151,58,0.25); }
+
+  /* Section header */
+  .section-header {
+    padding: 40px 60px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--cream);
+  }
+
+  .section-header .s-line {
+    flex: 1;
+    height: 1px;
+    background: rgba(201,151,58,0.2);
+  }
+
+  /* Gallery grid */
+  .gallery {
+    padding: 0 40px 60px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+
+  /* Ad card */
+  .ad-card {
+    background: #1A0E08;
+    border: 1px solid rgba(201,151,58,0.15);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .ad-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(201,151,58,0.5);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+
+  /* Card preview - scaled iframe */
+  .card-preview {
+    width: 100%;
+    aspect-ratio: 1;
+    position: relative;
+    overflow: hidden;
+    background: #0F0A06;
+  }
+
+  .card-preview iframe {
+    width: 1080px;
+    height: 1080px;
+    border: none;
+    transform-origin: top left;
+    transform: scale(var(--scale, 0.185));
+    pointer-events: none;
+  }
+
+  /* Day number overlay */
+  .day-overlay {
+    position: absolute;
+    top: 8px; left: 8px;
+    background: var(--espresso);
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 2px;
+    z-index: 5;
+  }
+
+  /* Card info */
+  .card-info {
+    padding: 12px 14px;
+    border-top: 1px solid rgba(201,151,58,0.12);
+  }
+
+  .card-date {
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    opacity: 0.8;
+  }
+
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.3;
+  }
+
+  .card-holiday {
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(248,241,228,0.45);
+    margin-top: 4px;
+    font-style: italic;
+  }
+
+  .card-open-btn {
+    display: block;
+    margin: 8px 14px 12px;
+    background: rgba(201,151,58,0.1);
+    border: 1px solid rgba(201,151,58,0.25);
+    color: var(--gold);
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px;
+    border-radius: 2px;
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+
+  .card-open-btn:hover { background: rgba(201,151,58,0.2); }
+
+  /* Brand info footer */
+  .brand-footer {
+    background: var(--dark);
+    border-top: 1px solid rgba(201,151,58,0.2);
+    padding: 40px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand-footer .bf-left {}
+
+  .brand-footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .brand-footer .bf-details {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.55);
+    line-height: 1.7;
+  }
+
+  .brand-footer .bf-right {
+    text-align: right;
+  }
+
+  .brand-footer .bf-site {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+  }
+
+  .brand-footer .bf-hash {
+    font-size: 13px;
+    color: rgba(201,151,58,0.5);
+    margin-top: 6px;
+    line-height: 1.6;
+  }
+
+  /* Credit */
+  .credit {
+    background: #080503;
+    padding: 16px 80px;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(248,241,228,0.25);
+    letter-spacing: 0.1em;
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+  <p class="hero-business">📍 Cafe Patachou · Nickel Plate · Fishers, Indiana</p>
+  <h1>April 2026<br><em>Social Media Ads</em></h1>
+  <p class="hero-sub">
+    <strong>30 static social media posts</strong> — one for every day of April.
+    Designed with Cafe Patachou's brand, incorporating holidays, national food days,
+    and spring seasonal themes.
+  </p>
+</div>
+
+<!-- Stats -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="s-num">30</div>
+    <div class="s-label">Total Ads</div>
+  </div>
+  <div class="stat-sep"></div>
+  <div class="stat">
+    <div class="s-num">1080px</div>
+    <div class="s-label">Square Format</div>
+  </div>
+  <div class="stat-sep"></div>
+  <div class="stat">
+    <div class="s-num">12+</div>
+    <div class="s-label">Holidays Featured</div>
+  </div>
+  <div class="stat-sep"></div>
+  <div class="stat">
+    <div class="s-num">HTML/CSS</div>
+    <div class="s-label">Format</div>
+  </div>
+</div>
+
+<!-- Gallery -->
+<div class="section-header">
+  <h2>All 30 April Ads</h2>
+  <div class="s-line"></div>
+</div>
+
+<div class="gallery">
+
+  <!-- Day 1 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 1</div>
+      <iframe src="day-01-apr1.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 1 · Wednesday</p>
+      <p class="card-title">No Fooling Around.</p>
+      <p class="card-holiday">April Fool's Day · Brunch Month Begins · Sourdough Day</p>
+    </div>
+    <a href="day-01-apr1.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 2</div>
+      <iframe src="day-02-apr2.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 2 · Thursday</p>
+      <p class="card-title">From Humble Classics to Greatness.</p>
+      <p class="card-holiday">National PB&J Day</p>
+    </div>
+    <a href="day-02-apr2.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 3</div>
+      <iframe src="day-03-apr3.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 3 · Friday</p>
+      <p class="card-title">Good Friday. Great Food.</p>
+      <p class="card-holiday">Good Friday · National Chocolate Mousse Day</p>
+    </div>
+    <a href="day-03-apr3.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 4 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 4</div>
+      <iframe src="day-04-apr4.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 4 · Saturday</p>
+      <p class="card-title">Tomorrow's Celebration Starts with Today's Brunch.</p>
+      <p class="card-holiday">Holy Saturday</p>
+    </div>
+    <a href="day-04-apr4.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 5 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 5</div>
+      <iframe src="day-05-apr5.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 5 · Sunday</p>
+      <p class="card-title">Happy Easter. Brunch Is On Us.</p>
+      <p class="card-holiday">🐣 Easter Sunday</p>
+    </div>
+    <a href="day-05-apr5.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 6 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 6</div>
+      <iframe src="day-06-apr6.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 6 · Monday</p>
+      <p class="card-title">Spring Has Sprung. Brunch Awaits.</p>
+      <p class="card-holiday">Post-Easter Monday</p>
+    </div>
+    <a href="day-06-apr6.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 7 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 7</div>
+      <iframe src="day-07-apr7.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 7 · Tuesday</p>
+      <p class="card-title">Baked Fresh Every Morning.</p>
+      <p class="card-holiday">National Coffee Cake Day</p>
+    </div>
+    <a href="day-07-apr7.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 8 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 8</div>
+      <iframe src="day-08-apr8.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 8 · Wednesday</p>
+      <p class="card-title">Flaky. Golden. Delicious.</p>
+      <p class="card-holiday">National Empanada Day</p>
+    </div>
+    <a href="day-08-apr8.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 9 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 9</div>
+      <iframe src="day-09-apr9.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 9 · Thursday</p>
+      <p class="card-title">Sweet Moments, Crafted Daily.</p>
+      <p class="card-holiday">National Almond Cookie Day</p>
+    </div>
+    <a href="day-09-apr9.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 10 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 10</div>
+      <iframe src="day-10-apr10.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 10 · Friday</p>
+      <p class="card-title">Wake Up to Something Warm.</p>
+      <p class="card-holiday">National Cinnamon Crescent Day</p>
+    </div>
+    <a href="day-10-apr10.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 11 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 11</div>
+      <iframe src="day-11-apr11.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 11 · Saturday</p>
+      <p class="card-title">We're Committed to Scratch.</p>
+      <p class="card-holiday">National Cheese Fondue Day</p>
+    </div>
+    <a href="day-11-apr11.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 12 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 12</div>
+      <iframe src="day-12-apr12.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 12 · Sunday</p>
+      <p class="card-title">The Ultimate Comfort Food. Elevated.</p>
+      <p class="card-holiday">National Grilled Cheese Day</p>
+    </div>
+    <a href="day-12-apr12.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 13 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 13</div>
+      <iframe src="day-13-apr13.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 13 · Monday</p>
+      <p class="card-title">Taste of Something Sweet.</p>
+      <p class="card-holiday">National Peach Cobbler Day</p>
+    </div>
+    <a href="day-13-apr13.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 14 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 14</div>
+      <iframe src="day-14-apr14.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 14 · Tuesday</p>
+      <p class="card-title">Nutty About Local Ingredients.</p>
+      <p class="card-holiday">National Pecan Day</p>
+    </div>
+    <a href="day-14-apr14.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 15 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 15</div>
+      <iframe src="day-15-apr15.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 15 · Wednesday</p>
+      <p class="card-title">You Deserve a Break.</p>
+      <p class="card-holiday">📋 Tax Day · Come eat your feelings</p>
+    </div>
+    <a href="day-15-apr15.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 16 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 16</div>
+      <iframe src="day-16-apr16.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 16 · Thursday</p>
+      <p class="card-title">Our Eggs Benedict. A Legend.</p>
+      <p class="card-holiday">🍳 National Eggs Benedict Day</p>
+    </div>
+    <a href="day-16-apr16.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 17 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 17</div>
+      <iframe src="day-17-apr17.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 17 · Friday</p>
+      <p class="card-title">Made From Scratch, Every Day.</p>
+      <p class="card-holiday">Friday Feature · Process & craft</p>
+    </div>
+    <a href="day-17-apr17.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 18 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 18</div>
+      <iframe src="day-18-apr18.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 18 · Saturday</p>
+      <p class="card-title">Weekend Brunch is Calling.</p>
+      <p class="card-holiday">Saturday Morning · Hours & Info</p>
+    </div>
+    <a href="day-18-apr18.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 19 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 19</div>
+      <iframe src="day-19-apr19.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 19 · Sunday</p>
+      <p class="card-title">We Season with Love (and Garlic).</p>
+      <p class="card-holiday">🧄 National Garlic Day</p>
+    </div>
+    <a href="day-19-apr19.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 20 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 20</div>
+      <iframe src="day-20-apr20.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 20 · Monday</p>
+      <p class="card-title">Spring Has Arrived on Our Menu.</p>
+      <p class="card-holiday">Spring Seasonal Menu · Pineapple Upside Down Cake Day</p>
+    </div>
+    <a href="day-20-apr20.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 21 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 21</div>
+      <iframe src="day-21-apr21.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 21 · Tuesday</p>
+      <p class="card-title">Plant-Powered, Scratch-Made.</p>
+      <p class="card-holiday">🫘 National Chickpea Day</p>
+    </div>
+    <a href="day-21-apr21.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 22 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 22</div>
+      <iframe src="day-22-apr22.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 22 · Wednesday</p>
+      <p class="card-title">We Believe in Local. We Believe in Organic.</p>
+      <p class="card-holiday">🌍 Earth Day 2026</p>
+    </div>
+    <a href="day-22-apr22.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 23 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 23</div>
+      <iframe src="day-23-apr23.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 23 · Thursday</p>
+      <p class="card-title">Life is Sweet at Patachou.</p>
+      <p class="card-holiday">🍰 National Cherry Cheesecake Day</p>
+    </div>
+    <a href="day-23-apr23.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 24 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 24</div>
+      <iframe src="day-24-apr24.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 24 · Friday</p>
+      <p class="card-title">Wrapped in Comfort.</p>
+      <p class="card-holiday">🌯 National Pigs in a Blanket Day</p>
+    </div>
+    <a href="day-24-apr24.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 25 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 25</div>
+      <iframe src="day-25-apr25.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 25 · Saturday</p>
+      <p class="card-title">Fresh Baked. Every Morning.</p>
+      <p class="card-holiday">🍞 National Zucchini Bread Day</p>
+    </div>
+    <a href="day-25-apr25.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 26 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 26</div>
+      <iframe src="day-26-apr26.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 26 · Sunday</p>
+      <p class="card-title">Twisted with Love.</p>
+      <p class="card-holiday">🥨 National Pretzel Day</p>
+    </div>
+    <a href="day-26-apr26.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 27 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 27</div>
+      <iframe src="day-27-apr27.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 27 · Monday</p>
+      <p class="card-title">When Lunch Becomes an Experience.</p>
+      <p class="card-holiday">🥩 National Prime Rib Day</p>
+    </div>
+    <a href="day-27-apr27.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 28 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 28</div>
+      <iframe src="day-28-apr28.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 28 · Tuesday</p>
+      <p class="card-title">Find Us at Nickel Plate, Fishers.</p>
+      <p class="card-holiday">📍 Location & Hours Spotlight</p>
+    </div>
+    <a href="day-28-apr28.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 29 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 29</div>
+      <iframe src="day-29-apr29.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 29 · Wednesday</p>
+      <p class="card-title">The Art of the Omelette.</p>
+      <p class="card-holiday">🍳 Signature Dish Feature</p>
+    </div>
+    <a href="day-29-apr29.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+  <!-- Day 30 -->
+  <div class="ad-card">
+    <div class="card-preview">
+      <div class="day-overlay">Day 30</div>
+      <iframe src="day-30-apr30.html" style="--scale:0.185;" scrolling="no"></iframe>
+    </div>
+    <div class="card-info">
+      <p class="card-date">April 30 · Thursday</p>
+      <p class="card-title">April was Delicious. Thank You, Fishers.</p>
+      <p class="card-holiday">🌸 End of Brunch Month · May Preview</p>
+    </div>
+    <a href="day-30-apr30.html" target="_blank" class="card-open-btn">Open Full Size ↗</a>
+  </div>
+
+</div>
+
+<!-- Brand footer -->
+<div class="brand-footer">
+  <div class="bf-left">
+    <h3>Cafe Patachou · Nickel Plate · Fishers, IN</h3>
+    <p class="bf-details">
+      8654 E 116th St · Fishers, IN 46038 · (317) 863-7530<br>
+      Mon–Fri 7am–3pm · Sat–Sun 8am–3pm
+    </p>
+  </div>
+  <div class="bf-right">
+    <p class="bf-site">cafepatachou.com</p>
+    <p class="bf-hash">
+      #CafePatachou · #FishersIN · #HamiltonCounty<br>
+      #NationalBrunchMonth · #ScratchMade · #LocalFirst
+    </p>
+  </div>
+</div>
+
+<div class="credit">
+  Created for Cafe Patachou Fishers · April 2026 · 30-Day Social Media Campaign · HoosierAutomations
+</div>
+
+</body>
+</html>

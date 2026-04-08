@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 6 – Spring Into the Week</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad {
+    background: var(--cp-cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  /* Left panel - sage green */
+  .left-panel {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    background: var(--cp-sage);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 50px;
+    overflow: hidden;
+  }
+
+  /* Diagonal cut */
+  .left-panel::after {
+    content: '';
+    position: absolute;
+    top: 0; right: -60px; bottom: 0;
+    width: 120px;
+    background: var(--cp-cream);
+    transform: skewX(-5deg);
+    z-index: 2;
+  }
+
+  .left-bg-circle {
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+    bottom: -150px; left: -150px;
+  }
+
+  .left-bg-circle-2 {
+    position: absolute;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+    top: -80px; right: -80px;
+  }
+
+  .date-vertical {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(248,241,228,0.6);
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    position: absolute;
+    left: 28px;
+    top: 50%;
+    transform: rotate(180deg) translateY(-50%);
+  }
+
+  .big-icon {
+    font-size: 100px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 3;
+  }
+
+  .left-headline {
+    font-family: var(--font-serif);
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 1.0;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+    margin-bottom: 16px;
+  }
+
+  .left-sub {
+    font-family: var(--font-script);
+    font-size: 36px;
+    color: var(--cp-gold);
+    text-align: center;
+    position: relative;
+    z-index: 3;
+  }
+
+  /* Right panel */
+  .right-panel {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px 55px 30px 70px;
+    position: relative;
+  }
+
+  .right-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    letter-spacing: 0.04em;
+    line-height: 1.3;
+  }
+
+  .logo span {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .monday-badge {
+    background: var(--cp-terracotta);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 2px;
+  }
+
+  .right-mid {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 0;
+  }
+
+  .day-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-sage);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .right-headline {
+    font-family: var(--font-serif);
+    font-size: 50px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+
+  .right-headline em {
+    font-style: italic;
+    color: var(--cp-terracotta);
+  }
+
+  .divider { width: 50px; height: 2px; background: var(--cp-gold); margin-bottom: 24px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    margin-bottom: 28px;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-terracotta); }
+
+  .menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    color: var(--cp-espresso);
+  }
+
+  .menu-item::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--cp-sage);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .right-bottom {
+    padding-top: 20px;
+    border-top: 1px solid var(--cp-mist);
+  }
+
+  .hours-info {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--cp-espresso);
+    opacity: 0.65;
+    line-height: 1.6;
+  }
+
+  .hours-info strong { opacity: 1; color: var(--cp-espresso); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <!-- Left panel -->
+  <div class="left-panel">
+    <div class="left-bg-circle"></div>
+    <div class="left-bg-circle-2"></div>
+    <span class="date-vertical">April 6 · 2026</span>
+    <div class="big-icon">🌷</div>
+    <h2 class="left-headline">Spring<br>Has<br>Sprung.</h2>
+    <p class="left-sub">Brunch awaits.</p>
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <div class="right-top">
+      <div class="logo">
+        Cafe Patachou
+        <span>Fishers · Nickel Plate</span>
+      </div>
+      <div class="monday-badge">Monday</div>
+    </div>
+
+    <div class="right-mid">
+      <p class="day-label">April 6 · Post-Easter Monday</p>
+      <h2 class="right-headline">
+        Start the<br>
+        week with<br>
+        <em>something real.</em>
+      </h2>
+      <div class="divider"></div>
+      <p class="body-text">
+        The holiday weekend may be over, but the good food
+        never stops. We're open bright and early —
+        <strong>scratch-made</strong> and ready for you.
+      </p>
+      <div class="menu-items">
+        <div class="menu-item">Omelettes made to order</div>
+        <div class="menu-item">Fresh-baked pastries & breads</div>
+        <div class="menu-item">Seasonal soups & salads</div>
+        <div class="menu-item">Local & organic ingredients</div>
+      </div>
+    </div>
+
+    <div class="right-bottom">
+      <p class="hours-info">
+        <strong>Open Monday–Friday 7am–3pm</strong><br>
+        8654 E 116th St · Fishers, IN · cafepatachou.com
+      </p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

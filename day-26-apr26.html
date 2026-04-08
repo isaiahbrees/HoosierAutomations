@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 26 – National Pretzel Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-espresso); flex-direction: column; }
+
+  /* Dark geometric bg */
+  .geo-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, #2A1206 0%, var(--cp-espresso) 50%, #1A0D04 100%);
+  }
+
+  /* Twisted pretzel pattern - CSS */
+  .pretzel-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 25% 25%, rgba(201,151,58,0.04) 3px, transparent 3px),
+      radial-gradient(circle at 75% 75%, rgba(201,151,58,0.03) 3px, transparent 3px);
+    background-size: 80px 80px;
+  }
+
+  /* Gold diagonal accent */
+  .gold-diagonal {
+    position: absolute;
+    top: 0; right: 0;
+    width: 300px; height: 300px;
+    background: linear-gradient(225deg, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .pretzel-badge {
+    background: rgba(201,151,58,0.15);
+    border: 1px solid rgba(201,151,58,0.4);
+    color: var(--cp-gold);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Main - horizontal layout */
+  .main {
+    flex: 1;
+    display: flex;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Left big visual */
+  .left-visual {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid rgba(201,151,58,0.15);
+    padding: 40px;
+  }
+
+  .pretzel-icon { font-size: 130px; }
+  .pretzel-icon-2 { font-size: 60px; opacity: 0.25; }
+
+  .visual-tag {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-top: 12px;
+    opacity: 0.7;
+  }
+
+  /* Right content */
+  .right-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 60px 40px 50px;
+  }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    opacity: 0.8;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 76px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.9;
+    margin-bottom: 20px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-gold); }
+
+  .tagline {
+    font-family: var(--font-script);
+    font-size: 40px;
+    color: var(--cp-terracotta);
+    margin-bottom: 28px;
+  }
+
+  .gold-bar { width: 60px; height: 2px; background: var(--cp-gold); margin-bottom: 28px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.78);
+    line-height: 1.75;
+    margin-bottom: 32px;
+  }
+
+  .body-text strong { color: var(--cp-gold); font-weight: 700; }
+
+  /* Sun hours block */
+  .sun-block {
+    background: rgba(201,151,58,0.1);
+    border-left: 3px solid var(--cp-gold);
+    padding: 16px 24px;
+  }
+
+  .sun-block p {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .sun-block .sub {
+    font-weight: 300;
+    font-size: 13px;
+    color: rgba(248,241,228,0.65);
+    text-transform: none;
+    letter-spacing: 0.04em;
+    margin-top: 4px;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.4);
+    border-top: 1px solid rgba(201,151,58,0.2);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="geo-bg"></div>
+  <div class="pretzel-pattern"></div>
+  <div class="gold-diagonal"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="pretzel-badge">April 26 · National Pretzel Day</span>
+  </div>
+
+  <div class="main">
+    <div class="left-visual">
+      <div class="pretzel-icon">🥨</div>
+      <div class="pretzel-icon-2">🥨 🥨</div>
+      <p class="visual-tag">National Pretzel Day</p>
+    </div>
+
+    <div class="right-content">
+      <p class="holiday-tag">Sunday · April 26, 2026</p>
+
+      <h1 class="headline">
+        Twisted<br>
+        with <em>Love.</em>
+      </h1>
+
+      <p class="tagline">The art of handmade.</p>
+
+      <div class="gold-bar"></div>
+
+      <p class="body-text">
+        We believe in the beauty of handcrafted food —
+        every <strong>twist, fold, and knead</strong> is an act
+        of love. Celebrate National Pretzel Day by treating
+        yourself to something made with real care, right here
+        in Fishers.
+      </p>
+
+      <div class="sun-block">
+        <p>Open Sunday 8am – 3pm</p>
+        <p class="sub">8654 E 116th St · Fishers, IN · cafepatachou.com</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      (317) 863-7530 · #NationalPretzelDay · #CafePatachou · #SundayBrunch
+    </span>
+  </div>
+</div>
+</body>
+</html>

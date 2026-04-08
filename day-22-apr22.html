@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 22 – Earth Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: #1E3A28; flex-direction: column; }
+
+  /* Deep forest gradient */
+  .forest-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, #0F2018 0%, #1E3A28 40%, #163222 80%, #0D1E14 100%);
+  }
+
+  /* Organic circles */
+  .circle-1 { position: absolute; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(74,124,89,0.2); top: 50%; left: 50%; transform: translate(-50%,-50%); }
+  .circle-2 { position: absolute; width: 400px; height: 400px; border-radius: 50%; border: 1px solid rgba(74,124,89,0.15); top: 50%; left: 50%; transform: translate(-50%,-50%); }
+  .circle-3 { position: absolute; width: 200px; height: 200px; border-radius: 50%; background: rgba(74,124,89,0.08); top: 50%; left: 50%; transform: translate(-50%,-50%); }
+
+  /* Earth glow */
+  .earth-glow {
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(74,124,89,0.1) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(74,124,89,0.3);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    letter-spacing: 0.05em;
+  }
+
+  .earth-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(74,124,89,0.2);
+    border: 1px solid rgba(74,124,89,0.5);
+    color: #7EC89A;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px 70px;
+  }
+
+  .earth-icon { font-size: 80px; margin-bottom: 16px; }
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: #7EC89A;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 80px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.9;
+    margin-bottom: 16px;
+  }
+
+  .headline .green { color: #7EC89A; }
+  .headline em { font-style: italic; }
+
+  .sub-line {
+    font-family: var(--font-script);
+    font-size: 44px;
+    color: var(--cp-gold);
+    margin-bottom: 32px;
+  }
+
+  .green-rule {
+    width: 90px; height: 2px;
+    background: linear-gradient(90deg, transparent, #7EC89A, transparent);
+    margin: 0 auto 32px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.82);
+    line-height: 1.75;
+    max-width: 720px;
+    margin-bottom: 40px;
+  }
+
+  .body-text strong { color: #7EC89A; font-weight: 700; }
+
+  /* Commitments */
+  .commitments {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    max-width: 820px;
+  }
+
+  .commitment {
+    flex: 1;
+    background: rgba(74,124,89,0.15);
+    border: 1px solid rgba(74,124,89,0.3);
+    padding: 20px 16px;
+    text-align: center;
+    border-radius: 2px;
+  }
+
+  .commitment .c-icon { font-size: 28px; margin-bottom: 10px; }
+
+  .commitment .c-title {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 900;
+    color: #7EC89A;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .commitment .c-desc {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.65);
+    line-height: 1.4;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.35);
+    border-top: 1px solid rgba(74,124,89,0.3);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="forest-bg"></div>
+  <div class="circle-1"></div>
+  <div class="circle-2"></div>
+  <div class="circle-3"></div>
+  <div class="earth-glow"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="earth-badge">🌍 Earth Day · April 22</span>
+  </div>
+
+  <div class="main">
+    <div class="earth-icon">🌍</div>
+    <p class="holiday-label">Earth Day · April 22, 2026</p>
+
+    <h1 class="headline">
+      We Believe<br>
+      in <span class="green"><em>Local.</em></span><br>
+      We Believe in<br>
+      <span class="green">Organic.</span>
+    </h1>
+
+    <p class="sub-line">Every day, not just today.</p>
+
+    <div class="green-rule"></div>
+
+    <p class="body-text">
+      Our commitment to the earth isn't just for Earth Day.
+      We <strong>source locally</strong>, support Indiana farms, use
+      <strong>organic ingredients</strong> whenever possible, and minimize waste —
+      because we believe great food and a healthy planet go hand in hand.
+    </p>
+
+    <div class="commitments">
+      <div class="commitment">
+        <div class="c-icon">🌾</div>
+        <p class="c-title">Local Farms</p>
+        <p class="c-desc">We partner with Indiana producers</p>
+      </div>
+      <div class="commitment">
+        <div class="c-icon">🌿</div>
+        <p class="c-title">Organic</p>
+        <p class="c-desc">Organic when possible, always</p>
+      </div>
+      <div class="commitment">
+        <div class="c-icon">♻️</div>
+        <p class="c-title">Mindful Kitchen</p>
+        <p class="c-desc">Reducing waste, one meal at a time</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · cafepatachou.com · #EarthDay2026 · #EatLocal · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>

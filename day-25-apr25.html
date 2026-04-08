@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 25 – National Zucchini Bread Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-cream); flex-direction: column; }
+
+  /* Spring garden feel */
+  .garden-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 600px 400px at 70% 20%, rgba(74,124,89,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 500px 400px at 20% 80%, rgba(201,151,58,0.06) 0%, transparent 60%);
+  }
+
+  /* Horizontal color stripe layout */
+  .top-stripe {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 12px;
+    background: linear-gradient(90deg,
+      var(--cp-sage) 0%, var(--cp-sage) 33%,
+      var(--cp-gold) 33%, var(--cp-gold) 66%,
+      var(--cp-terracotta) 66%, var(--cp-terracotta) 100%
+    );
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 28px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(92,51,23,0.1);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    letter-spacing: 0.05em;
+  }
+
+  .sat-badge {
+    background: var(--cp-sage);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border-radius: 2px;
+  }
+
+  /* Three column layout */
+  .three-col {
+    flex: 1;
+    display: flex;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Left thin column */
+  .col-accent {
+    width: 100px;
+    background: var(--cp-sage);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .col-accent .vertical-text {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: rgba(248,241,228,0.65);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  /* Main center column */
+  .col-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 50px;
+  }
+
+  .holiday-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-sage);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .bread-icon { font-size: 64px; margin-bottom: 10px; }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 72px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.9;
+    margin-bottom: 16px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-sage); }
+
+  .divider { width: 60px; height: 2px; background: var(--cp-gold); margin-bottom: 24px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    margin-bottom: 28px;
+    opacity: 0.82;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-sage); opacity: 1; }
+
+  .script-close {
+    font-family: var(--font-script);
+    font-size: 40px;
+    color: var(--cp-terracotta);
+  }
+
+  /* Right info column */
+  .col-info {
+    width: 280px;
+    background: var(--cp-espresso);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .info-block {}
+
+  .info-block .i-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .info-block .i-value {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    line-height: 1.3;
+  }
+
+  .info-sep { width: 40px; height: 1px; background: rgba(248,241,228,0.15); }
+
+  .quote-block {
+    font-family: var(--font-script);
+    font-size: 28px;
+    color: var(--cp-gold);
+    line-height: 1.4;
+    opacity: 0.85;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="garden-bg"></div>
+  <div class="top-stripe"></div>
+
+  <div class="header">
+    <span class="logo">Cafe Patachou</span>
+    <span class="sat-badge">Saturday Brunch · Apr 25</span>
+  </div>
+
+  <div class="three-col">
+    <div class="col-accent">
+      <span class="vertical-text">National Zucchini Bread Day</span>
+    </div>
+
+    <div class="col-main">
+      <p class="holiday-label">April 25 · Zucchini Bread Day</p>
+      <div class="bread-icon">🍞</div>
+
+      <h1 class="headline">
+        Fresh Baked.<br>
+        <em>Every<br>Morning.</em>
+      </h1>
+
+      <div class="divider"></div>
+
+      <p class="body-text">
+        From zucchini bread to croissants, our bakers are in
+        before dawn crafting <strong>fresh-baked goodness</strong>
+        from scratch — with seasonal, local ingredients.
+        That's our Saturday promise.
+      </p>
+
+      <p class="script-close">Come taste the difference.</p>
+    </div>
+
+    <div class="col-info">
+      <div class="info-block">
+        <p class="i-label">Today's Hours</p>
+        <p class="i-value">8am – 3pm</p>
+      </div>
+      <div class="info-sep"></div>
+      <div class="info-block">
+        <p class="i-label">Address</p>
+        <p class="i-value">8654 E 116th St<br>Fishers, IN</p>
+      </div>
+      <div class="info-sep"></div>
+      <div class="info-block">
+        <p class="i-label">Phone</p>
+        <p class="i-value">(317) 863-7530</p>
+      </div>
+      <div class="info-sep"></div>
+      <p class="quote-block">"Baked with<br>love, daily."</p>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      cafepatachou.com · #ZucchiniBreadDay · #ScratchBaked · #NationalBrunchMonth
+    </span>
+  </div>
+</div>
+</body>
+</html>

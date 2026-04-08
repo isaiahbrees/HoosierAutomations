@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 20 – Spring Menu Spotlight</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-cream); flex-direction: column; }
+
+  /* Spring wash */
+  .spring-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 700px 500px at 30% 40%, rgba(74,124,89,0.09) 0%, transparent 60%),
+      radial-gradient(ellipse 500px 400px at 80% 70%, rgba(201,151,58,0.07) 0%, transparent 60%);
+  }
+
+  /* Botanical border strips */
+  .top-botanical {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    background: linear-gradient(90deg,
+      var(--cp-sage) 0%, var(--cp-gold) 25%, var(--cp-terracotta) 50%,
+      var(--cp-gold) 75%, var(--cp-sage) 100%
+    );
+  }
+
+  /* Header */
+  .header {
+    position: relative;
+    z-index: 10;
+    padding: 30px 70px;
+    text-align: center;
+    border-bottom: 1px solid rgba(92,51,23,0.1);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    letter-spacing: 0.06em;
+  }
+
+  .logo-sub {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* Season badge */
+  .season-badge {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-sage);
+    padding: 14px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .season-badge p {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  .season-badge .icon { font-size: 20px; }
+
+  /* Main */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 24px 80px;
+  }
+
+  .spring-icons {
+    font-size: 44px;
+    letter-spacing: 12px;
+    margin-bottom: 20px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 82px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 0.9;
+    margin-bottom: 16px;
+  }
+
+  .headline em { font-style: italic; color: var(--cp-sage); }
+
+  .headline .gold { color: var(--cp-gold); }
+
+  .sub-line {
+    font-family: var(--font-script);
+    font-size: 44px;
+    color: var(--cp-terracotta);
+    margin-bottom: 32px;
+  }
+
+  .divider { width: 70px; height: 2px; background: var(--cp-gold); margin: 0 auto 32px; }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    max-width: 700px;
+    margin-bottom: 36px;
+    opacity: 0.82;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-sage); opacity: 1; }
+
+  /* Menu teaser cards */
+  .menu-cards {
+    display: flex;
+    gap: 12px;
+  }
+
+  .menu-card {
+    flex: 1;
+    background: var(--cp-espresso);
+    padding: 20px 16px;
+    text-align: center;
+    border-radius: 2px;
+  }
+
+  .menu-card .card-icon { font-size: 32px; margin-bottom: 8px; }
+
+  .menu-card .card-name {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--cp-cream);
+    margin-bottom: 4px;
+  }
+
+  .menu-card .card-desc {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(248,241,228,0.65);
+    line-height: 1.4;
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+  }
+
+  .ad-footer .brand-name { color: var(--cp-espresso); }
+  .ad-footer .brand-details { color: var(--cp-espresso); opacity: 0.6; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="spring-bg"></div>
+  <div class="top-botanical"></div>
+
+  <div class="header">
+    <div class="logo">Cafe Patachou</div>
+    <div class="logo-sub">Fishers · Nickel Plate · Indiana</div>
+  </div>
+
+  <div class="season-badge">
+    <span class="icon">🌸</span>
+    <p>Spring Has Arrived on Our Menu · Monday, April 20</p>
+    <span class="icon">🌱</span>
+  </div>
+
+  <div class="main">
+    <div class="spring-icons">🌿 🌷 ☀️</div>
+
+    <h1 class="headline">
+      Fresh.<br>
+      <em>Seasonal.</em><br>
+      <span class="gold">Incredible.</span>
+    </h1>
+
+    <p class="sub-line">Spring is on the menu.</p>
+
+    <div class="divider"></div>
+
+    <p class="body-text">
+      Spring means new flavors, fresh ingredients, and exciting additions
+      to our <strong>scratch-made menu</strong>. We partner with local farms
+      to bring you the very best of the season — right here in Fishers.
+    </p>
+
+    <div class="menu-cards">
+      <div class="menu-card">
+        <div class="card-icon">🥚</div>
+        <p class="card-name">Omelettes</p>
+        <p class="card-desc">Made to order, every time</p>
+      </div>
+      <div class="menu-card">
+        <div class="card-icon">🥗</div>
+        <p class="card-name">Seasonal Salads</p>
+        <p class="card-desc">Fresh spring greens daily</p>
+      </div>
+      <div class="menu-card">
+        <div class="card-icon">🍵</div>
+        <p class="card-name">House Soups</p>
+        <p class="card-desc">Scratch-made, warm & bold</p>
+      </div>
+      <div class="menu-card">
+        <div class="card-icon">🥐</div>
+        <p class="card-name">Fresh Pastries</p>
+        <p class="card-desc">Baked in-house daily</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou · Fishers</span>
+    <span class="brand-details">
+      8654 E 116th St · Mon–Fri 7am–3pm · Sat–Sun 8am–3pm · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

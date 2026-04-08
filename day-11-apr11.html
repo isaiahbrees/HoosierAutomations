@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 11 – National Cheese Fondue Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-cream); }
+
+  /* Grid texture */
+  .grid-bg {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(92,51,23,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(92,51,23,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  /* Bold top color block */
+  .top-block {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-terracotta);
+    padding: 0 60px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .top-block::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 0; right: 0;
+    height: 80px;
+    background: var(--cp-cream);
+    transform: skewY(-2deg);
+    z-index: 2;
+  }
+
+  .top-logo {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(248,241,228,0.7);
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+  }
+
+  .top-headline {
+    font-family: var(--font-serif);
+    font-size: 84px;
+    font-weight: 900;
+    color: var(--cp-cream);
+    line-height: 0.88;
+    position: relative;
+    z-index: 3;
+  }
+
+  .top-headline .italic { font-style: italic; }
+  .top-headline .gold { color: var(--cp-gold); }
+
+  /* Big icon floating */
+  .big-icon {
+    position: absolute;
+    right: 80px; top: 50%;
+    transform: translateY(-50%);
+    font-size: 140px;
+    z-index: 1;
+    opacity: 0.25;
+  }
+
+  /* Bottom content */
+  .bottom-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 50px 70px 30px;
+    position: relative;
+    z-index: 5;
+  }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .sub-headline {
+    font-family: var(--font-serif);
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--cp-espresso);
+    line-height: 1.2;
+    margin-bottom: 28px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    max-width: 720px;
+    margin-bottom: 36px;
+    opacity: 0.85;
+  }
+
+  .body-text strong { font-weight: 700; color: var(--cp-terracotta); opacity: 1; }
+
+  /* Tags row */
+  .tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+
+  .tag {
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 2px;
+  }
+
+  .tag.outline {
+    background: transparent;
+    border: 1.5px solid var(--cp-espresso);
+    color: var(--cp-espresso);
+  }
+
+  /* Footer */
+  .ad-footer {
+    position: relative;
+    z-index: 10;
+    background: var(--cp-espresso);
+    border-top: none;
+  }
+
+  .ad-footer .brand-name { color: var(--cp-cream); }
+  .ad-footer .brand-details { color: rgba(248,241,228,0.5); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="grid-bg"></div>
+
+  <div class="top-block">
+    <p class="top-logo">Cafe Patachou · Fishers, IN</p>
+    <h1 class="top-headline">
+      We're<br>
+      <span class="italic gold">Committed</span><br>
+      to Scratch.
+    </h1>
+    <div class="big-icon">🧀</div>
+  </div>
+
+  <div class="bottom-content">
+    <p class="holiday-tag">National Cheese Fondue Day · April 11</p>
+
+    <h2 class="sub-headline">
+      Because real food<br>
+      deserves real ingredients.
+    </h2>
+
+    <p class="body-text">
+      On National Cheese Fondue Day, we celebrate what we do every day:
+      use <strong>premium, locally sourced</strong> ingredients to build something
+      extraordinary. No shortcuts. No compromises. Just honest, delicious food
+      made with care from our kitchen to your table.
+    </p>
+
+    <div class="tags">
+      <div class="tag">Scratch Made</div>
+      <div class="tag outline">Local Ingredients</div>
+      <div class="tag outline">Fishers, IN</div>
+      <div class="tag">Est. 1989</div>
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="brand-name">Cafe Patachou</span>
+    <span class="brand-details">
+      8654 E 116th St · Fishers, IN · Mon–Fri 7am–3pm · Sat–Sun 8am–3pm · cafepatachou.com
+    </span>
+  </div>
+</div>
+</body>
+</html>

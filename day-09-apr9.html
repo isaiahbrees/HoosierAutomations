@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cafe Patachou | April 9 – Almond Cookie Day</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { margin: 0; background: #1a1a1a; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+
+  .ad { background: var(--cp-linen); }
+
+  /* Polka dot pattern */
+  .dots-bg {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(circle, var(--cp-terracotta) 3px, transparent 3px);
+    background-size: 60px 60px;
+    opacity: 0.07;
+  }
+
+  /* Centered circle layout */
+  .outer-ring {
+    position: absolute;
+    width: 680px; height: 680px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(92,51,23,0.1);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .inner-ring {
+    position: absolute;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    background: var(--cp-cream);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 60px rgba(92,51,23,0.08);
+  }
+
+  /* Brand strip top */
+  .top-strip {
+    position: relative;
+    z-index: 20;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--cp-espresso);
+  }
+
+  .logo {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cp-cream);
+  }
+
+  .date-tag {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cp-gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* Center content */
+  .center {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -46%);
+    width: 480px;
+    text-align: center;
+    z-index: 10;
+  }
+
+  .cookie-icon { font-size: 72px; display: block; margin-bottom: 12px; }
+
+  .holiday-tag {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 900;
+    color: var(--cp-terracotta);
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .headline {
+    font-family: var(--font-serif);
+    font-size: 62px;
+    font-weight: 900;
+    color: var(--cp-espresso);
+    line-height: 1.0;
+    margin-bottom: 12px;
+  }
+
+  .headline em { color: var(--cp-terracotta); font-style: italic; }
+
+  .script-line {
+    font-family: var(--font-script);
+    font-size: 40px;
+    color: var(--cp-gold);
+    margin-bottom: 22px;
+  }
+
+  .divider {
+    width: 60px; height: 2px;
+    background: var(--cp-gold);
+    margin: 0 auto 22px;
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--cp-espresso);
+    line-height: 1.75;
+    opacity: 0.8;
+  }
+
+  .body-text strong { font-weight: 700; opacity: 1; color: var(--cp-terracotta); }
+
+  /* Hours ring label at bottom */
+  .hours-bottom {
+    position: absolute;
+    bottom: 85px; left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+  }
+
+  .hours-pill {
+    display: inline-flex;
+    gap: 28px;
+    background: var(--cp-espresso);
+    color: var(--cp-cream);
+    padding: 14px 36px;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hours-pill .divider-v { opacity: 0.3; }
+
+  /* Footer */
+  .ad-footer {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    z-index: 20;
+    background: var(--cp-mist);
+    border-top: 2px solid var(--cp-gold);
+    padding: 16px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-brand { font-family: var(--font-serif); font-size: 18px; font-weight: 700; color: var(--cp-espresso); }
+  .footer-info { font-family: var(--font-sans); font-size: 12px; color: var(--cp-espresso); opacity: 0.6; text-align: right; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="dots-bg"></div>
+  <div class="outer-ring"></div>
+  <div class="inner-ring"></div>
+
+  <div class="top-strip">
+    <span class="logo">Cafe Patachou</span>
+    <span class="date-tag">Thursday · April 9</span>
+  </div>
+
+  <div class="center">
+    <span class="cookie-icon">🍪</span>
+    <p class="holiday-tag">National Almond Cookie Day</p>
+    <h1 class="headline">
+      <em>Sweet</em><br>
+      Moments,<br>
+      Crafted Daily.
+    </h1>
+    <p class="script-line">Just for you.</p>
+    <div class="divider"></div>
+    <p class="body-text">
+      From delicate pastries to house-made baked goods,
+      every bite at Cafe Patachou is made with
+      <strong>premium ingredients</strong> and genuine love.
+      Treat yourself to something sweet today.
+    </p>
+  </div>
+
+  <div class="hours-bottom">
+    <div class="hours-pill">
+      Mon–Fri 7am–3pm
+      <span class="divider-v">|</span>
+      Sat–Sun 8am–3pm
+    </div>
+  </div>
+
+  <div class="ad-footer">
+    <span class="footer-brand">Cafe Patachou · Fishers</span>
+    <span class="footer-info">
+      8654 E 116th St · Fishers, IN 46038<br>
+      cafepatachou.com · #CafePatachou
+    </span>
+  </div>
+</div>
+</body>
+</html>
