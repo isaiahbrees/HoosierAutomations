@@ -23,7 +23,7 @@ import { config }        from '../src/config.js';
 import { log }           from '../src/logger.js';
 import { createProduct } from '../src/shopify/product.js';
 
-requireEnv(['SHOPIFY_STORE_URL', 'SHOPIFY_ACCESS_TOKEN']);
+requireEnv(['SHOPIFY_STORE_URL', 'SHOPIFY_CLIENT_ID', 'SHOPIFY_CLIENT_SECRET']);
 
 log.bold('\nBloomRoot Shopify Setup\n');
 

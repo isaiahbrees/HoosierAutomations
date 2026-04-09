@@ -5,9 +5,10 @@ export const config = {
   },
 
   shopify: {
-    storeUrl:    process.env.SHOPIFY_STORE_URL,
-    accessToken: process.env.SHOPIFY_ACCESS_TOKEN,
-    apiVersion:  '2024-10',
+    storeUrl:     process.env.SHOPIFY_STORE_URL,
+    clientId:     process.env.SHOPIFY_CLIENT_ID,
+    clientSecret: process.env.SHOPIFY_CLIENT_SECRET,
+    apiVersion:   '2024-10',
   },
 
   meta: {

@@ -25,7 +25,7 @@ import { getUnfulfilledOrders }  from '../src/shopify/orders.js';
 import { createOrder }           from '../src/cjdropshipping/client.js';
 
 requireEnv([
-  'SHOPIFY_STORE_URL', 'SHOPIFY_ACCESS_TOKEN',
+  'SHOPIFY_STORE_URL', 'SHOPIFY_CLIENT_ID', 'SHOPIFY_CLIENT_SECRET',
   'CJ_EMAIL', 'CJ_PASSWORD', 'CJ_PRODUCT_VID',
 ]);
 
