@@ -1,0 +1,26 @@
+# Environment — never commit credentials
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Generated output (scripts and reports are local artifacts)
+output/scripts/*.json
+output/reports/*.json
+output/reports/*.txt
+output/scripts/*.txt
+
+# Keep the output directory structure
+!output/scripts/.gitkeep
+!output/reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

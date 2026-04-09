@@ -1,0 +1,22 @@
+{
+  "name": "bloomroot-automation",
+  "version": "1.0.0",
+  "description": "Automated AI UGC farm for BloomRoot Rosemary Hair Growth Serum — script generation, ad launch, ROAS monitoring, and order sync",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "generate":     "node commands/generate-scripts.js",
+    "setup-store":  "node commands/setup-store.js",
+    "launch-meta":  "node commands/launch-meta.js",
+    "launch-tiktok":"node commands/launch-tiktok.js",
+    "sync-orders":  "node commands/sync-orders.js",
+    "monitor":      "node commands/monitor.js",
+    "report":       "node commands/report.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5"
+  }
+}
