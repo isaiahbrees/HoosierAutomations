@@ -7,6 +7,7 @@
     "node": ">=18.0.0"
   },
   "scripts": {
+    "authenticate": "node commands/authenticate.js",
     "generate":     "node commands/generate-scripts.js",
     "setup-store":  "node commands/setup-store.js",
     "launch-meta":  "node commands/launch-meta.js",

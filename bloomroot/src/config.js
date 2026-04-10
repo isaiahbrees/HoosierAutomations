@@ -8,6 +8,7 @@ export const config = {
     storeUrl:     process.env.SHOPIFY_STORE_URL,
     clientId:     process.env.SHOPIFY_CLIENT_ID,
     clientSecret: process.env.SHOPIFY_CLIENT_SECRET,
+    accessToken:  process.env.SHOPIFY_ACCESS_TOKEN,  // set by commands/authenticate.js
     apiVersion:   '2024-10',
   },
 
